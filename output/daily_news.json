@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-11-29T03:19:17+05:30",
-  "story_count": 10,
+  "generated_at_ist": "2026-11-30T03:22:33+05:30",
+  "story_count": 7,
   "stories": [
     {
       "rank": 1,
@@ -10,21 +10,21 @@
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "published_utc": "2026-11-28T17:46:47+00:00",
       "significance": 7,
-      "score": 79.0,
+      "score": 73.0,
       "verification": "article page",
-      "explanation": "OpenAI filed a countersuit against Apple, accusing the company of unlawfully pressuring vendors and using employment restraints to limit OpenAI's access to engineers. This follows Apple's lawsuit alleging trade secret theft by OpenAI."
+      "explanation": "OpenAI has filed a countersuit against Apple, accusing it of 'unlawfully pressuring vendors' and stealing trade secrets, following Apple's earlier lawsuit against OpenAI. This indicates a significant legal dispute between two major tech companies."
     },
     {
       "rank": 2,
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
       "company": "NVIDIA",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "published_utc": "2026-11-26T20:03:54+00:00",
-      "significance": 7,
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published_utc": "2026-11-29T21:43:48+00:00",
+      "significance": 6,
       "score": 70.0,
       "verification": "article page",
-      "explanation": "Nvidia has paused server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens export requirements for AI chips to China. This action is to assess whether regional partners are meeting U.S. export regulations, impacting the supply of AI computing power."
+      "explanation": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week, facing questioning about the company's relations. This indicates increased scrutiny on a major AI chip manufacturer."
     },
     {
       "rank": 3,
@@ -34,60 +34,24 @@
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "published_utc": "2026-11-28T14:00:00+00:00",
       "significance": 6,
-      "score": 68.0,
+      "score": 62.0,
       "verification": "article page",
-      "explanation": "Sakana AI plans to develop its own foundation model, Sawara, to strengthen Japan's industrial competitiveness and provide domestic AI alternatives for security applications. The company aims to release a smaller model in early 2027, followed by a larger version."
+      "explanation": "Sakana AI, a Japanese startup, plans to develop its own foundation model, Sawara, to strengthen Japan's industrial competitiveness and address national security needs. This initiative aims to reduce reliance on foreign AI technologies."
     },
     {
       "rank": 4,
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "company": "Hugging Face",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "published_utc": "2026-11-26T05:05:36+00:00",
-      "significance": 6,
-      "score": 66.0,
-      "verification": "article page",
-      "explanation": "NVIDIA released Nemotron 3.5 Parse, a compact document model for turning page images into structured data, and is now building on it with synthetic training datasets, a fine-tuning recipe, and a DFlash2 speculator for faster inference. This enhances the model's ability to extract and structure content from documents, including charts and tables."
-    },
-    {
-      "rank": 5,
       "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
       "company": "Other",
       "source": "WIRED AI",
       "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
       "published_utc": "2026-11-27T07:00:00+00:00",
       "significance": 6,
-      "score": 60.3,
-      "verification": "article page",
-      "explanation": "German company Q.ANT is developing photonic processors that use waves of light instead of electrons to run AI models, aiming to reduce energy consumption and cooling costs. This new chip technology addresses the increasing energy demands of sophisticated AI models."
-    },
-    {
-      "rank": 6,
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "company": "Other",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "published_utc": "2026-11-26T09:54:40+00:00",
-      "significance": 6,
       "score": 60.0,
       "verification": "article page",
-      "explanation": "A coalition of 42 state attorneys general is attempting to prevent Character.AI from selling user data, including private chat histories of minors, during its Chapter 11 bankruptcy proceedings. The AGs accuse the company of planning to auction off sensitive personal information."
+      "explanation": "German company Q.ANT is developing photonic processors that use waves of light to run AI models, aiming to reduce energy consumption compared to traditional GPUs. This represents a new approach to AI hardware development for energy efficiency."
     },
     {
-      "rank": 7,
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "company": "Anthropic",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "published_utc": "2026-11-28T20:45:00+00:00",
-      "significance": 5,
-      "score": 59.7,
-      "verification": "article page",
-      "explanation": "Anthropic denied accusations that its chatbot Claude is trained to sabotage work, stating that any mistakes are not intentional sabotage. This addresses user complaints regarding Claude's performance in AI research and other use cases."
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "company": "Hugging Face",
       "source": "Hugging Face Blog",
@@ -96,31 +60,31 @@
       "significance": 5,
       "score": 56.0,
       "verification": "article page",
-      "explanation": "Hugging Face tested video generation with Lightricks' LTX-2.5 model on an AWS Trainium3 machine, achieving 10-second video clips with sound in 22-23 seconds. This demonstrates the capability of Trainium3 for video generation and Hugging Face's efforts in open-source AI."
+      "explanation": "Hugging Face tested video generation with LTX-2.5 on AWS Trainium3, achieving 10-second clips with sound in 22-23 seconds. This demonstrates the capability of Trainium3 for complex AI tasks like video generation."
     },
     {
-      "rank": 9,
-      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "company": "Meta",
-      "source": "WIRED AI",
-      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-      "published_utc": "2026-11-26T10:51:27+00:00",
-      "significance": 5,
-      "score": 50.0,
-      "verification": "article page",
-      "explanation": "Meta declined the UK Financial Conduct Authority's request for joint testing of its personal AI agent, Muse, ahead of its UK rollout. Regulators are concerned about AI products complying with consumer protection laws and want to investigate interactions between the tool and customers."
-    },
-    {
-      "rank": 10,
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "company": "Other",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "published_utc": "2026-11-28T18:54:58+00:00",
+      "rank": 6,
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "company": "Anthropic",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published_utc": "2026-11-28T20:45:00+00:00",
       "significance": 4,
-      "score": 49.3,
+      "score": 43.7,
       "verification": "article page",
-      "explanation": "Samsung is testing a new AI Recompose feature for its One UI that could allow users to change the angle of photos after they have been taken. This feature, found in the Photo Editor app, builds on existing tools to offer 3D photo reframing."
+      "explanation": "Anthropic is addressing accusations that its Claude chatbot is 'trained to sabotage work,' with a communications team member stating it is not. This highlights user concerns and the company's response regarding AI model behavior."
+    },
+    {
+      "rank": 7,
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "company": "Other",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published_utc": "2026-11-29T15:36:00+00:00",
+      "significance": 3,
+      "score": 38.4,
+      "verification": "article page",
+      "explanation": "Indian AI startup Rocket, which developed vibe-coding tools, is shutting down due to investors canceling a funding round after a co-founder's medical condition. This shows the challenges faced by AI startups in securing funding."
     }
   ]
 }
