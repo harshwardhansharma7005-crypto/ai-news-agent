@@ -1,46 +1,46 @@
-🤖 AI breakthroughs: From cracking historical mysteries to reshaping software engineering!
-📅 01 Dec 2026 | Daily AI News Roundup
+🤖 New AI breakthroughs from NVIDIA, OpenAI, Neuralink, and Google
+📅 02 Dec 2026 | Daily AI News Roundup
 
-1. People must remain in control of the future
-OpenAI proposed a starting point for shared AI safety standards to ensure people remain in control as AI becomes more capable. This initiative emphasizes the importance of human empowerment and deliberate choices in developing superintelligence.
-🔗 Source: OpenAI - https://openai.com/index/people-must-remain-in-control-of-the-future
+1. NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI
+Amazon EC2 P7 UltraServers powered by the NVIDIA Vera Rubin platform became generally available on AWS, advancing cloud access for model training and agentic AI.
+🔗 Source: NVIDIA Blog - https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/
 
-2. How agents are reshaping software engineering
-Google Antigravity is introducing new agentic features, including Orchestrator, /swarm, and Remote Agents, which coordinate Gemini 4 models for complex software engineering tasks. This development aims to transform software engineering by enabling more autonomous and efficient coding workflows.
-🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/
+2. CellGemma: Predicting cell responses to help accelerate cancer research
+Google DeepMind introduced CellGemma, an open foundation model that predicts how human cells respond to treatments to accelerate cancer research.
+🔗 Source: Google DeepMind - https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
 
-3. We're rolling out a new model training control for Search Services History.
-Google is rolling out a new setting that allows users to opt out of having their Search Services History used to train generative AI models, while still keeping their history. This provides users with more granular control over their data privacy in relation to AI training.
-🔗 Source: Google AI Blog - https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+3. OpenAI and AWS expand partnership at re:Invent
+OpenAI and AWS expanded their partnership at re:Invent, bringing cyber defense models, managed agents, and enterprise tools to Amazon Bedrock.
+🔗 Source: OpenAI - https://openai.com/index/openai-aws-reinvent-2026
 
-4. OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.
-OpenAI's latest model, ChatGPT 6.2 Astra, identified the artist behind an 1808 sketchbook, demonstrating AI's potential for breakthroughs in historical research. This highlights the model's advanced capabilities in analyzing historical archives and making complex deductions.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/
+4. NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines
+NVIDIA announced new open models for humanoid robots and navigation, a safety-certified robot chip, and infrastructure investments for physical AI at GTC Washington, D.C.
+🔗 Source: NVIDIA Blog - https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/
 
-5. AI has helped crack the No. 1 problem in math. What now?
-Anthropic's chatbot Claude helped a mathematician crack the Riemann hypothesis, a major math problem, demonstrating AI's advanced problem-solving capabilities in mathematics.
-🔗 Source: MIT Technology Review AI - https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/
+5. Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments
+Ai2 released DR Tulu 2, an open deep research agent, and the DR-Anything framework on Hugging Face to scale simulated training environments.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/allenai/dr-tulu2
 
-6. Anthropic delays AI model training to address safety, "self improvement" concerns
-Anthropic delayed its next AI model training by six weeks to address safety and 'self-improvement' concerns, moving technical employees to focus on alignment and security.
-🔗 Source: Ars Technica AI - https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/
+6. Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race
+Neuralink received FDA approval to launch its first pivotal U.S. clinical trial for an implantable brain-computer interface targeting adults with severe ALS-related paralysis.
+🔗 Source: WIRED AI - https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/
 
-7. State of Open Source on Hugging Face: Fall 2026
-Hugging Face released a report on the state of open-source AI, noting rapid adoption of open models, particularly from Chinese labs, and highlighting new releases from Western companies. This indicates a dynamic and competitive open-source AI landscape.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
+7. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date
+Amazon released Ergo, an open-weight AI model designed for complex multi-step coding and agentic tasks to rival Chinese and proprietary competitors.
+🔗 Source: WIRED AI - https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/
 
-8. Introducing Olmicro: Small, efficient hybrid models built in the open
-Ai2 released Olmicro, a suite of five open base language models ranging from 275 million to 2.7 billion parameters, designed for research and experimentation with modest compute resources. This initiative aims to provide researchers with modern, accessible models for studying language model behavior.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/allenai/olmicro
+8. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
+Anthropic published new breakthroughs in lattice cryptography, which secures data against quantum computer attacks. The publication addressed recent rumors regarding encryption breakthroughs.
+🔗 Source: MIT Technology Review AI - https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
 
-9. Amazon takes another shot at productivity software, this time with AI agents
-Amazon launched Quick Docs, Quick Sheets, and Quick Slides as part of AWS Quick, integrating AI agents into productivity software for businesses. These AI agents can proactively make edits, leave comments, and keep data up-to-date, aiming to enhance workplace productivity.
-🔗 Source: Ars Technica AI - https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
+9. Accurate scientific data curation and citation verification with Google Antigravity
+Google introduced new Dataset Curator and Citation Checker features in its Antigravity agentic science workbench to help researchers curate datasets and verify citations.
+🔗 Source: Google DeepMind - https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
 
-10. Nvidia tightens chip controls with new hires and tracking requirements
-Nvidia introduced new chip controls, including C-suite security positions and mandatory Fleet Intelligence software for non-U.S. neocloud customers, to enhance export control compliance.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+10. Harness Engineering Through Configuration: What VAKRA Taught CUGA
+IBM Research tested improvements to its open-source CUGA agent harness on the VAKRA benchmark, significantly increasing multi-hop task success rates without changing the base model.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
 
-Stay informed on the latest AI advancements! Follow us for tomorrow's update and join the conversation.
+Be sure to follow our page for tomorrow's AI update!
 
-#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #GoogleAI #DeepMind #Anthropic #Claude #HuggingFace #NVIDIA
+#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #GoogleAI #DeepMind #OpenAI #HuggingFace #Anthropic #Claude
