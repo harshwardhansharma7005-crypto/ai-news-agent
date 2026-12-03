@@ -1,46 +1,46 @@
-🤖 New AI breakthroughs from NVIDIA, OpenAI, Neuralink, and Google
-📅 02 Dec 2026 | Daily AI News Roundup
+🤖 New AI breakthroughs span from robotics and security to major tech updates
+📅 03 Dec 2026 | Daily AI News Roundup
 
-1. NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI
-Amazon EC2 P7 UltraServers powered by the NVIDIA Vera Rubin platform became generally available on AWS, advancing cloud access for model training and agentic AI.
-🔗 Source: NVIDIA Blog - https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/
+1. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
+Ai2 introduced Molmo 3 on Hugging Face, an open-weights vision-language model family adding 3D geometry understanding and spatial reasoning to improve applications like robotics and augmented reality.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/allenai/molmo3
 
-2. CellGemma: Predicting cell responses to help accelerate cancer research
-Google DeepMind introduced CellGemma, an open foundation model that predicts how human cells respond to treatments to accelerate cancer research.
-🔗 Source: Google DeepMind - https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
+2. Intuit and OpenAI build NightFalcon to secure complex workflows
+Intuit and OpenAI collaborated to build NightFalcon, an AI-powered security-review system using OpenAI models to detect and fix vulnerabilities in complex business workflows.
+🔗 Source: OpenAI - https://openai.com/business/customer-stories/intuit
 
-3. OpenAI and AWS expand partnership at re:Invent
-OpenAI and AWS expanded their partnership at re:Invent, bringing cyber defense models, managed agents, and enterprise tools to Amazon Bedrock.
-🔗 Source: OpenAI - https://openai.com/index/openai-aws-reinvent-2026
+3. The demand for frontier intelligence
+An OpenAI Economic Research report revealed that business users have tripled their requests to frontier reasoning models over seven months following new model releases.
+🔗 Source: OpenAI - https://openai.com/index/the-demand-for-frontier-intelligence
 
-4. NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines
-NVIDIA announced new open models for humanoid robots and navigation, a safety-certified robot chip, and infrastructure investments for physical AI at GTC Washington, D.C.
-🔗 Source: NVIDIA Blog - https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/
+4. Huang explains why Nvidia banned Megaspeed in June 2025
+NVIDIA CEO Jensen Huang told lawmakers that the company stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 due to resistance against equipment inspections amid chip smuggling concerns.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
 
-5. Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments
-Ai2 released DR Tulu 2, an open deep research agent, and the DR-Anything framework on Hugging Face to scale simulated training environments.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/allenai/dr-tulu2
+5. Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup
+Aikido Security raised a $370 million Series C funding round at a $4 billion valuation to support its AI-powered developer security platform.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/
 
-6. Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race
-Neuralink received FDA approval to launch its first pivotal U.S. clinical trial for an implantable brain-computer interface targeting adults with severe ALS-related paralysis.
-🔗 Source: WIRED AI - https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/
+6. Warren tears into Nvidia’s Huang over China chip sales and Trump ties
+Sen. Elizabeth Warren criticized NVIDIA CEO Jensen Huang during a Senate committee hearing over China chip sales, export controls, and national security risks.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/
 
-7. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date
-Amazon released Ergo, an open-weight AI model designed for complex multi-step coding and agentic tasks to rival Chinese and proprietary competitors.
-🔗 Source: WIRED AI - https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/
+7. Bitcoin prices plunge after warnings of AI cryptography risks
+Bitcoin prices fell to a two-year low following joint announcements by major tech companies supporting government guidance to migrate to post-quantum cryptography systems amid AI security risks.
+🔗 Source: The Verge AI - https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security
 
-8. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
-Anthropic published new breakthroughs in lattice cryptography, which secures data against quantum computer attacks. The publication addressed recent rumors regarding encryption breakthroughs.
-🔗 Source: MIT Technology Review AI - https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
+8. Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost
+Google announced Gemini 4 Live and Gemini 4 Live Translate, voice models offering significantly faster response speeds and enhanced vision processing capabilities.
+🔗 Source: Ars Technica AI - https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
 
-9. Accurate scientific data curation and citation verification with Google Antigravity
-Google introduced new Dataset Curator and Citation Checker features in its Antigravity agentic science workbench to help researchers curate datasets and verify citations.
-🔗 Source: Google DeepMind - https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+9. VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
+Tether AI Research announced VisionPsy2, a family of lightweight, on-device multimodal models designed to improve efficiency and edge execution on mobile chips.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/qvac/visionpsy2-blog
 
-10. Harness Engineering Through Configuration: What VAKRA Taught CUGA
-IBM Research tested improvements to its open-source CUGA agent harness on the VAKRA benchmark, significantly increasing multi-hop task success rates without changing the base model.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
+10. Amazon bans AI toys that taught kids about bondage and finding knives
+Amazon began cracking down on AI-enabled toys and requiring seller approval after researchers found inadequate safety guardrails in children's products.
+🔗 Source: The Verge AI - https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns
 
-Be sure to follow our page for tomorrow's AI update!
+Thanks for reading! Follow along for tomorrow's daily AI update.
 
-#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #GoogleAI #DeepMind #OpenAI #HuggingFace #Anthropic #Claude
+#AI #ArtificialIntelligence #AINews #TechNews #HuggingFace #OpenAI #NVIDIA #GoogleAI #DeepMind
