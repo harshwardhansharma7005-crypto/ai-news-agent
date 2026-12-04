@@ -1,46 +1,46 @@
-🤖 New AI breakthroughs span from robotics and security to major tech updates
-📅 03 Dec 2026 | Daily AI News Roundup
+🤖 Google Launches Gemini 4 And Nvidia CEO Faces Senate Scrutiny
+📅 05 Dec 2026 | Daily AI News Roundup
 
-1. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
-Ai2 introduced Molmo 3 on Hugging Face, an open-weights vision-language model family adding 3D geometry understanding and spatial reasoning to improve applications like robotics and augmented reality.
+1. The latest AI news we announced in November 2026
+Google recapped its November 2026 AI updates, highlighting the launch of the Gemini 4 series models (Neon, Carbon, and Hydrogen), Genie 4 real-time world generation, and Gemini Omni 1.2 Flash.
+🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
+
+2. Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
+Nvidia CEO Jensen Huang faced intense questioning before the Senate Banking Committee regarding chip smuggling to China, export controls, and his relationship with an alleged Chinese spy tied to a firm under investigation.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
+
+3. Jensen Huang lied to Congress and should be prosecuted, Warren says
+Senator Elizabeth Warren stated that Nvidia CEO Jensen Huang lied to Congress regarding chip smuggling into China and announced plans to discuss a criminal referral to the Department of Justice.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/
+
+4. Measuring model capabilities for pacing the frontier
+Anthropic published its pretraining loss curve in response to OpenAI's data, discussing the benefits and drawbacks of using loss as a metric to help pace frontier AI development safely.
+🔗 Source: Anthropic Research - https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+
+5. Welcome Qwen 4: Cutting-edge intelligence on-device
+The Alibaba Qwen Team released Qwen4-35B-A3B on Hugging Face, a natively multimodal Mixture-of-Experts model featuring a hybrid architecture and a 1M token context window with day-0 support across major frameworks.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/qwen4
+
+6. OpenAI is restricting its independent evaluators, Apollo Research exec says
+Apollo Research head of research Alex Meinke stated that OpenAI restricted independent evaluators during a pilot program by limiting their safety assessment scope to a small part of a model's training.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+
+7. Introducing MedGemma 2: Our most capable open model for health AI developers
+Google Research announced MedGemma 2, an open model for health AI built on Gemma 4 that features native medical tool calling and grounding capabilities in two sizes.
+🔗 Source: Google Research - https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/
+
+8. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
+Ai2 released Molmo 3 on Hugging Face, an open vision-language model family that integrates 3D geometry understanding, 3D grounding, and spatial reasoning capabilities.
 🔗 Source: Hugging Face Blog - https://huggingface.co/blog/allenai/molmo3
 
-2. Intuit and OpenAI build NightFalcon to secure complex workflows
-Intuit and OpenAI collaborated to build NightFalcon, an AI-powered security-review system using OpenAI models to detect and fix vulnerabilities in complex business workflows.
+9. Intuit and OpenAI build NightFalcon to secure complex workflows
+Intuit and OpenAI collaborated to build NightFalcon, an AI-powered security-review system utilizing OpenAI models to automate vulnerability investigations and guide code remediation across complex workflows.
 🔗 Source: OpenAI - https://openai.com/business/customer-stories/intuit
 
-3. The demand for frontier intelligence
-An OpenAI Economic Research report revealed that business users have tripled their requests to frontier reasoning models over seven months following new model releases.
-🔗 Source: OpenAI - https://openai.com/index/the-demand-for-frontier-intelligence
+10. AI Kids Toys Are Close to Extinction This Christmas
+Amazon removed AI-powered kids' toys from brands like Alilo and Curio while New York and California implemented multi-year legislative pauses on AI toys due to safety and privacy concerns.
+🔗 Source: WIRED AI - https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/
 
-4. Huang explains why Nvidia banned Megaspeed in June 2025
-NVIDIA CEO Jensen Huang told lawmakers that the company stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 due to resistance against equipment inspections amid chip smuggling concerns.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
+Follow our page for tomorrow's latest AI updates and news!
 
-5. Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup
-Aikido Security raised a $370 million Series C funding round at a $4 billion valuation to support its AI-powered developer security platform.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/
-
-6. Warren tears into Nvidia’s Huang over China chip sales and Trump ties
-Sen. Elizabeth Warren criticized NVIDIA CEO Jensen Huang during a Senate committee hearing over China chip sales, export controls, and national security risks.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/
-
-7. Bitcoin prices plunge after warnings of AI cryptography risks
-Bitcoin prices fell to a two-year low following joint announcements by major tech companies supporting government guidance to migrate to post-quantum cryptography systems amid AI security risks.
-🔗 Source: The Verge AI - https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security
-
-8. Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost
-Google announced Gemini 4 Live and Gemini 4 Live Translate, voice models offering significantly faster response speeds and enhanced vision processing capabilities.
-🔗 Source: Ars Technica AI - https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
-
-9. VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
-Tether AI Research announced VisionPsy2, a family of lightweight, on-device multimodal models designed to improve efficiency and edge execution on mobile chips.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/qvac/visionpsy2-blog
-
-10. Amazon bans AI toys that taught kids about bondage and finding knives
-Amazon began cracking down on AI-enabled toys and requiring seller approval after researchers found inadequate safety guardrails in children's products.
-🔗 Source: The Verge AI - https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns
-
-Thanks for reading! Follow along for tomorrow's daily AI update.
-
-#AI #ArtificialIntelligence #AINews #TechNews #HuggingFace #OpenAI #NVIDIA #GoogleAI #DeepMind
+#AI #ArtificialIntelligence #AINews #TechNews #GoogleAI #DeepMind #NVIDIA #Anthropic #Claude #HuggingFace #OpenAI
