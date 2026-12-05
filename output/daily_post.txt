@@ -1,46 +1,46 @@
-🤖 Google Launches Gemini 4 And Nvidia CEO Faces Senate Scrutiny
-📅 05 Dec 2026 | Daily AI News Roundup
+🤖 Major AI news includes TSMC investing in Arizona and YouTube changing music payouts
+📅 06 Dec 2026 | Daily AI News Roundup
 
-1. The latest AI news we announced in November 2026
-Google recapped its November 2026 AI updates, highlighting the launch of the Gemini 4 series models (Neon, Carbon, and Hydrogen), Genie 4 real-time world generation, and Gemini Omni 1.2 Flash.
-🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
+1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+TSMC announced an additional $100 billion investment into its Arizona chip manufacturing campus during a groundbreaking ceremony attended by major tech executives.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
 
-2. Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
-Nvidia CEO Jensen Huang faced intense questioning before the Senate Banking Committee regarding chip smuggling to China, export controls, and his relationship with an alleged Chinese spy tied to a firm under investigation.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
+2. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+OpenAI, Anthropic, and other major tech companies issued a joint statement supporting government guidance to accelerate the transition to post-quantum cryptography after research identified cryptography weaknesses.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
 
-3. Jensen Huang lied to Congress and should be prosecuted, Warren says
-Senator Elizabeth Warren stated that Nvidia CEO Jensen Huang lied to Congress regarding chip smuggling into China and announced plans to discuss a criminal referral to the Department of Justice.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/
+3. In new SEC filing, Nvidia faults its own bosses as Huang probe continues
+Nvidia delayed its 10-Q financial filing and disclosed in an SEC notice that its board is investigating executives regarding relationships tied to a customer suspected of smuggling chips to China. This corporate governance crisis highlights scrutiny over Nvidia's compliance and leadership.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
 
-4. Measuring model capabilities for pacing the frontier
-Anthropic published its pretraining loss curve in response to OpenAI's data, discussing the benefits and drawbacks of using loss as a metric to help pace frontier AI development safely.
-🔗 Source: Anthropic Research - https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+4. Joint statement from OpenAI and Anthropic on recent advances in cryptography
+OpenAI and Anthropic reported discovering underlying mathematical weaknesses in online cryptography while testing unreleased models and expressed support for migrating to NIST's post-quantum standards.
+🔗 Source: OpenAI - https://openai.com/index/joint-statement-recent-advances-cryptography
 
-5. Welcome Qwen 4: Cutting-edge intelligence on-device
-The Alibaba Qwen Team released Qwen4-35B-A3B on Hugging Face, a natively multimodal Mixture-of-Experts model featuring a hybrid architecture and a 1M token context window with day-0 support across major frameworks.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/qwen4
+5. Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling
+Meta introduced Long Memory Search Modeling, a machine learning technology that treats scaling historical user engagement data for ads recommendations as a retrieval problem.
+🔗 Source: Meta Engineering - https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
 
-6. OpenAI is restricting its independent evaluators, Apollo Research exec says
-Apollo Research head of research Alex Meinke stated that OpenAI restricted independent evaluators during a pilot program by limiting their safety assessment scope to a small part of a model's training.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
-
-7. Introducing MedGemma 2: Our most capable open model for health AI developers
-Google Research announced MedGemma 2, an open model for health AI built on Gemma 4 that features native medical tool calling and grounding capabilities in two sizes.
-🔗 Source: Google Research - https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/
-
-8. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
-Ai2 released Molmo 3 on Hugging Face, an open vision-language model family that integrates 3D geometry understanding, 3D grounding, and spatial reasoning capabilities.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/allenai/molmo3
-
-9. Intuit and OpenAI build NightFalcon to secure complex workflows
-Intuit and OpenAI collaborated to build NightFalcon, an AI-powered security-review system utilizing OpenAI models to automate vulnerability investigations and guide code remediation across complex workflows.
-🔗 Source: OpenAI - https://openai.com/business/customer-stories/intuit
-
-10. AI Kids Toys Are Close to Extinction This Christmas
-Amazon removed AI-powered kids' toys from brands like Alilo and Curio while New York and California implemented multi-year legislative pauses on AI toys due to safety and privacy concerns.
+6. AI Kids Toys Are Close to Extinction This Christmas
+Amazon removed AI-powered children's toys from its store and major retailers pulled problematic chatbot toys following investigations and state-level legislative bans due to inappropriate content.
 🔗 Source: WIRED AI - https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/
 
-Follow our page for tomorrow's latest AI updates and news!
+7. YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
+YouTube announced it will exclude 'fully AI' tracks from subscription revenue payouts to protect human musicians and introduced a voice-simulation removal tool. This policy change impacts how AI-generated music creators are compensated on the platform.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
 
-#AI #ArtificialIntelligence #AINews #TechNews #GoogleAI #DeepMind #NVIDIA #Anthropic #Claude #HuggingFace #OpenAI
+8. Ash: a leading Physical AI model built for the edge
+Multiverse Computing introduced Ash, a compact Vision-Language-Action model built on π0.5 that runs on off-the-shelf edge computers.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+
+9. Robo-soldier startup imploding after co-founder firing, missed payrolls
+Humanoid robotics startup Foundation Future Industries faced a severe cash crunch, missed payrolls, and a wrongful termination lawsuit from its fired co-founder against the CEO.
+🔗 Source: Ars Technica AI - https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/
+
+10. AI video can now reframe reality, making it harder than ever to tell what’s real
+New AI video generation tools allow creators to blend real footage with imaginary camera angles and perspectives, blurring the line between authentic and synthetic media.
+🔗 Source: The Verge AI - https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat
+
+Be sure to follow our page for tomorrow's daily update on all the latest developments!
+
+#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #OpenAI #MetaAI #HuggingFace
