@@ -1,46 +1,46 @@
-🤖 Major AI news includes TSMC investing in Arizona and YouTube changing music payouts
-📅 06 Dec 2026 | Daily AI News Roundup
+🤖 OpenAI and Anthropic reveal crypto weaknesses and YouTube demonetizes AI music
+📅 07 Dec 2026 | Daily AI News Roundup
 
-1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips
-TSMC announced an additional $100 billion investment into its Arizona chip manufacturing campus during a groundbreaking ceremony attended by major tech executives.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
-
-2. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-OpenAI, Anthropic, and other major tech companies issued a joint statement supporting government guidance to accelerate the transition to post-quantum cryptography after research identified cryptography weaknesses.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
-
-3. In new SEC filing, Nvidia faults its own bosses as Huang probe continues
-Nvidia delayed its 10-Q financial filing and disclosed in an SEC notice that its board is investigating executives regarding relationships tied to a customer suspected of smuggling chips to China. This corporate governance crisis highlights scrutiny over Nvidia's compliance and leadership.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
-
-4. Joint statement from OpenAI and Anthropic on recent advances in cryptography
-OpenAI and Anthropic reported discovering underlying mathematical weaknesses in online cryptography while testing unreleased models and expressed support for migrating to NIST's post-quantum standards.
+1. Joint statement from OpenAI and Anthropic on recent advances in cryptography
+OpenAI and Anthropic reported discovering mathematical weaknesses in online cryptography while testing unreleased models, prompting support for a faster transition to NIST's post-quantum standards.
 🔗 Source: OpenAI - https://openai.com/index/joint-statement-recent-advances-cryptography
 
-5. Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling
-Meta introduced Long Memory Search Modeling, a machine learning technology that treats scaling historical user engagement data for ads recommendations as a retrieval problem.
-🔗 Source: Meta Engineering - https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
+2. Welcome Qwen 4: Cutting-edge intelligence on-device
+The Alibaba Qwen Team released Qwen4-35B-A3B on Hugging Face, a natively multimodal Mixture-of-Experts model featuring a 1M token context window and hybrid architecture.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/qwen4
 
-6. AI Kids Toys Are Close to Extinction This Christmas
-Amazon removed AI-powered children's toys from its store and major retailers pulled problematic chatbot toys following investigations and state-level legislative bans due to inappropriate content.
-🔗 Source: WIRED AI - https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/
+3. YouTube is demonetizing AI music
+YouTube is demonetizing fully AI-generated music from subscription pools and launching a singing-voice likeness detection tool to flag AI imitators.
+🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
 
-7. YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
-YouTube announced it will exclude 'fully AI' tracks from subscription revenue payouts to protect human musicians and introduced a voice-simulation removal tool. This policy change impacts how AI-generated music creators are compensated on the platform.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+4. How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models
+NVIDIA launched NIM microservices featuring agentic tuning that delivers up to 2x the output-token throughput per GPU for open models compared to default open-source engines.
+🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/
 
-8. Ash: a leading Physical AI model built for the edge
-Multiverse Computing introduced Ash, a compact Vision-Language-Action model built on π0.5 that runs on off-the-shelf edge computers.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+5. Expanding AI access for California’s public servants
+OpenAI announced a partnership with the State of California to make ChatGPT Enterprise available to state and local government workers with no monthly platform fee and 50% off usage.
+🔗 Source: OpenAI - https://openai.com/index/expanding-ai-access-california-government
 
-9. Robo-soldier startup imploding after co-founder firing, missed payrolls
-Humanoid robotics startup Foundation Future Industries faced a severe cash crunch, missed payrolls, and a wrongful termination lawsuit from its fired co-founder against the CEO.
-🔗 Source: Ars Technica AI - https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/
+6. Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+Vibe-coding startup Anything is shutting down its AI app builder and disabling its editor, recommending that customers migrate their projects to rival Replit.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
 
-10. AI video can now reframe reality, making it harder than ever to tell what’s real
-New AI video generation tools allow creators to blend real footage with imaginary camera angles and perspectives, blurring the line between authentic and synthetic media.
-🔗 Source: The Verge AI - https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat
+7. Attorney General Todd Blanche doesn’t think Nvidia committed any crimes
+U.S. Attorney General Todd Blanche stated that the Justice Department has found no evidence that Nvidia or CEO Jensen Huang committed any crimes.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
 
-Be sure to follow our page for tomorrow's daily update on all the latest developments!
+8. Tidal Is Building a Safe Haven From AI Music Slop
+Tidal announced it will remove an estimated 29 million 100-percent AI-generated songs from its platform starting December 9 and ban future uploads.
+🔗 Source: WIRED AI - https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/
 
-#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #OpenAI #MetaAI #HuggingFace
+9. Vagueposting Is Fueling AI-Related Encryption Panic
+Confusion and public speculation arose following Anthropic's post-quantum encryption research rollout combined with separate AI-assisted research findings, prompting shifts in government guidance toward post-quantum encryption.
+🔗 Source: WIRED AI - https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/
+
+10. How to train your robot, with Odyssey CEO Oliver Cameron
+Odyssey CEO Oliver Cameron discussed building world models trained on vast amounts of video to control real-world humanoid robots, arguing that previous self-driving car approaches were too narrow.
+🔗 Source: The Verge AI - https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+
+Follow our page for tomorrow's AI updates!
+
+#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #HuggingFace #GoogleAI #DeepMind #NVIDIA #Anthropic #Claude
