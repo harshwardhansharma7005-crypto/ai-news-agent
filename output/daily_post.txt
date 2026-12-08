@@ -1,46 +1,46 @@
-🤖 OpenAI and Anthropic reveal crypto weaknesses and YouTube demonetizes AI music
-📅 07 Dec 2026 | Daily AI News Roundup
+🤖 Tech Giants Partner to Connect AI Agents and Tidal Removes AI Songs
+📅 08 Dec 2026 | Daily AI News Roundup
 
-1. Joint statement from OpenAI and Anthropic on recent advances in cryptography
-OpenAI and Anthropic reported discovering mathematical weaknesses in online cryptography while testing unreleased models, prompting support for a faster transition to NIST's post-quantum standards.
-🔗 Source: OpenAI - https://openai.com/index/joint-statement-recent-advances-cryptography
+1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up
+Reports detailed a 2019 nonpublic agreement between NVIDIA and Chinese regulators regarding Mellanox technology, which Chinese AI lab DeepSeek used to train a frontier LLM in 2024.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
 
-2. Welcome Qwen 4: Cutting-edge intelligence on-device
-The Alibaba Qwen Team released Qwen4-35B-A3B on Hugging Face, a natively multimodal Mixture-of-Experts model featuring a 1M token context window and hybrid architecture.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/qwen4
+2. Nvidia, Microsoft, and OpenAI team up to connect AI agents
+OpenAI, Nvidia, Microsoft, and Notion backed a new initiative to adopt 'Interoperable Context' standards that enable sharing skills, plugins, and instructions across different AI agents.
+🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
 
-3. YouTube is demonetizing AI music
-YouTube is demonetizing fully AI-generated music from subscription pools and launching a singing-voice likeness detection tool to flag AI imitators.
+3. OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations
+OpenAI asked federal courts to dismiss lawsuits related to the Tumbler Ridge school shooting, arguing it had no legal duty to alert law enforcement regarding the shooter's interactions with ChatGPT.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+
+4. NVIDIA Open Models Invite Researchers to Break Ground Across Fields
+At NeurIPS, NVIDIA showcased new open models, tools for AI agents, and physical AI datasets to help researchers address data shortages and improve agent performance.
+🔗 Source: NVIDIA Blog - https://blogs.nvidia.com/blog/neurips-open-models-research/
+
+5. Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales
+Microsoft announced Azure Speech LLM 11-2026, expanding its multilingual transcription capabilities to 103 languages across 166 locales with improved processing speed and accuracy.
+🔗 Source: Microsoft Foundry Blog - https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/
+
+6. From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta
+Meta introduced the Ads Serving Efficiency Agent (ASEA), an orchestration agent designed to coordinate specialized subagents and optimize capacity across Meta's ads inference fleet.
+🔗 Source: Meta Engineering - https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/
+
+7. YouTube is demonetizing AI music
+YouTube is demonetizing AI-generated music and launching an AI likeness detection tool for singing voices to protect artists.
 🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
 
-4. How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models
-NVIDIA launched NIM microservices featuring agentic tuning that delivers up to 2x the output-token throughput per GPU for open models compared to default open-source engines.
-🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/
+8. Can coding agents accelerate social science?
+Anthropic published a randomized controlled trial giving 400 social scientists access to Claude Code, finding they started 14% more empirical projects over six months compared to a control group.
+🔗 Source: Anthropic Research - https://www.anthropic.com/research/social-science-rct
 
-5. Expanding AI access for California’s public servants
-OpenAI announced a partnership with the State of California to make ChatGPT Enterprise available to state and local government workers with no monthly platform fee and 50% off usage.
-🔗 Source: OpenAI - https://openai.com/index/expanding-ai-access-california-government
+9. Instinct and DoorDash team up for agent-led deliveries
+Instinct partnered with DoorDash to allow users to place food and retail delivery orders by texting an AI agent connected to their DoorDash account.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/
 
-6. Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
-Vibe-coding startup Anything is shutting down its AI app builder and disabling its editor, recommending that customers migrate their projects to rival Replit.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+10. Tidal is getting rid of 29 million AI songs nobody asked for
+Tidal announced it will remove an estimated 29 million songs deemed likely to be 100% AI-generated starting December 9 to address low-listen platform clutter.
+🔗 Source: Ars Technica AI - https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/
 
-7. Attorney General Todd Blanche doesn’t think Nvidia committed any crimes
-U.S. Attorney General Todd Blanche stated that the Justice Department has found no evidence that Nvidia or CEO Jensen Huang committed any crimes.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+Follow our page for tomorrow's latest AI updates!
 
-8. Tidal Is Building a Safe Haven From AI Music Slop
-Tidal announced it will remove an estimated 29 million 100-percent AI-generated songs from its platform starting December 9 and ban future uploads.
-🔗 Source: WIRED AI - https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/
-
-9. Vagueposting Is Fueling AI-Related Encryption Panic
-Confusion and public speculation arose following Anthropic's post-quantum encryption research rollout combined with separate AI-assisted research findings, prompting shifts in government guidance toward post-quantum encryption.
-🔗 Source: WIRED AI - https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/
-
-10. How to train your robot, with Odyssey CEO Oliver Cameron
-Odyssey CEO Oliver Cameron discussed building world models trained on vast amounts of video to control real-world humanoid robots, arguing that previous self-driving car approaches were too narrow.
-🔗 Source: The Verge AI - https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
-
-Follow our page for tomorrow's AI updates!
-
-#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #HuggingFace #GoogleAI #DeepMind #NVIDIA #Anthropic #Claude
+#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #OpenAI #Microsoft #MetaAI #GoogleAI #DeepMind #Anthropic #Claude
