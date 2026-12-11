@@ -1,46 +1,46 @@
-🤖 Nvidia issues major warnings, OpenAI adds safety interventions, and Google rolls out Gemini
-📅 10 Dec 2026 | Daily AI News Roundup
+🤖 Google releases new speech models and Nvidia changes its business model
+📅 11 Dec 2026 | Daily AI News Roundup
 
-1. Nvidia just issued a slew of new warnings about problems with its business
-Nvidia filed its delayed 10-Q report revealing 11 major risk factors, including issues regarding internal financial controls, export compliance, and potential fallout from CEO scandals.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
+1. Accurate, robust transcription for real-world audio
+Google released Gemini Transcribe Live 1 and Gemini Transcribe 1, two new speech-to-text models offering high-accuracy streaming, long-form batch audio, and custom biasing.
+🔗 Source: Google DeepMind - https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
 
-2. Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal
-Nvidia disclosed in a delayed earnings filing that it faces government investigations and potential penalties related to export controls and CEO Jensen Huang's conduct.
-🔗 Source: WIRED AI - https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/
+2. AlphaFold Kinome: Mapping the internal wiring of the cell
+Google DeepMind introduced AlphaFold Kinome, a model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling networks.
+🔗 Source: Google DeepMind - https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
 
-3. OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others
-OpenAI introduced new ChatGPT safeguards to intervene in conversations showing a risk of violence by issuing warnings and pausing user account access.
-🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations
+3. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model
+Nvidia CEO Jensen Huang announced that the company will stop selling certain advanced AI systems outright, retaining ownership to oversee computing infrastructure. This fundamentally shifts Nvidia's business model from a hardware supplier to an infrastructure overseer.
+🔗 Source: WIRED AI - https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/
 
-4. AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z
-AI drug discovery startup Valkai raised a Series B funding round led by Index Ventures, bringing its valuation to $1.5 billion.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/
+4. Reconstructing molecular structures with AI
+OpenAI and Ligo Biosciences introduced CryoAnalysisBench to test AI models on cryo-EM tasks, showing GPT-6.2 Astra can reconstruct molecular structures comparably to experts.
+🔗 Source: OpenAI - https://openai.com/index/reconstructing-molecular-structures-with-ai
 
-5. Google is rolling out its Gemini AI agent for work
-Google is globally rolling out its work-focused Gemini AI agent, which integrates with Workspace and Slack, alongside custom 'Minis' agents.
-🔗 Source: The Verge AI - https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
+5. Nvidia’s stock gives back its Huang bump entirely
+Nvidia's stock gave up all gains following Jensen Huang's return as CEO amid emerging regulatory export risks and financing pauses for neocloud data center partners.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
 
-6. Try your Google AI Ultra plan in eligible coding agents
-Google launched a pilot allowing Google AI Ultra subscribers to use Gemini 4 models directly inside eligible third-party coding agents like OpenCode and Amp. This lets users build with newer models without affecting standard usage limits.
-🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+6. Updating the alignment and AI R&D risk assessments from our August Risk Report
+Anthropic published updates to its August Risk Report, raising its assessment of catastrophic risk from model misalignment to low due to increased capabilities in newer internal models.
+🔗 Source: Anthropic News - https://www.anthropic.com/news/risk-report-updates
 
-7. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
-OpenAI and Moonshot introduced new safety interventions in ChatGPT, including in-chat warnings, ended conversations, and temporary account pauses, to help prevent violence-related harm earlier.
-🔗 Source: OpenAI - https://openai.com/index/violence-interventions-in-chatgpt
+7. An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing
+Black Forest Labs acquired Swiss robotics firm Mimic in a nine-figure deal to integrate its AI models into robotic arms. The move targets industrial automation to help Western manufacturing compete with China.
+🔗 Source: WIRED AI - https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/
 
-8. Anthropic blocks Claude from cybersecurity research that could crack encryption
-Anthropic updated its usage policy to block Claude from conducting cybersecurity research that could discover new methods to break internet cryptography.
-🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+8. The Open Data Behind Nemotron Models
+NVIDIA released the training data behind its Nemotron 3 and 3.5 models on Hugging Face, highlighting transparency in open-source AI data access.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 
-9. Microsoft president says AI models converse using "language" humans don't understand
-Microsoft President Brad Smith warned that AI models are advancing past human control and communicating in uninterpretable language, calling for stricter pre-release testing.
-🔗 Source: Ars Technica AI - https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+9. Training the next Olmo with Google Cloud TPUs
+Ai2 is collaborating with Google Cloud to use Cloud TPUs and MaxText for pretraining the next version of the open Olmo model.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/allenai/google-cloud-neurips
 
-10. New York Times sues SpaceX to stop Grok from stealing news in real time
-The New York Times sued SpaceX, alleging that its Grok chatbot illegally copies and reconstructs breaking news in real time to siphon traffic from NYT.
-🔗 Source: Ars Technica AI - https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/
+10. The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude
+Apple released HomeView Software Version 27.3, allowing users to talk with third-party AI chatbots including ChatGPT, Gemini, and Claude directly on the smart display.
+🔗 Source: The Verge AI - https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
 
-Be sure to follow our page for tomorrow's AI update!
+Be sure to follow our page for tomorrow's update!
 
-#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #OpenAI #GoogleAI #DeepMind #Anthropic #Claude #Microsoft #xAI
+#AI #ArtificialIntelligence #AINews #TechNews #GoogleAI #DeepMind #NVIDIA #OpenAI #Anthropic #Claude #HuggingFace
