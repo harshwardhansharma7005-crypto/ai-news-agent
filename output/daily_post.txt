@@ -1,46 +1,46 @@
-🤖 Google releases new speech models and Nvidia changes its business model
-📅 11 Dec 2026 | Daily AI News Roundup
+🤖 OpenAI Unveils GPT-6.3 Astra and Big AI Updates Across the Industry
+📅 12 Dec 2026 | Daily AI News Roundup
 
-1. Accurate, robust transcription for real-world audio
-Google released Gemini Transcribe Live 1 and Gemini Transcribe 1, two new speech-to-text models offering high-accuracy streaming, long-form batch audio, and custom biasing.
-🔗 Source: Google DeepMind - https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+1. Introducing GPT‑6.3 Astra
+OpenAI introduced GPT-6.3 Astra, its new flagship model for coding, visual design, and professional work, outperforming competitors on key benchmarks while lowering costs.
+🔗 Source: OpenAI - https://openai.com/index/introducing-gpt-6-3-astra
 
-2. AlphaFold Kinome: Mapping the internal wiring of the cell
-Google DeepMind introduced AlphaFold Kinome, a model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling networks.
-🔗 Source: Google DeepMind - https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+2. OpenAI says GPT-6.3 Astra now natively understands video and audio
+OpenAI announced GPT-6.3 Astra, its new flagship model capable of natively processing audio and video together instead of parsing still images and text transcripts separately.
+🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
 
-3. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model
-Nvidia CEO Jensen Huang announced that the company will stop selling certain advanced AI systems outright, retaining ownership to oversee computing infrastructure. This fundamentally shifts Nvidia's business model from a hardware supplier to an infrastructure overseer.
-🔗 Source: WIRED AI - https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/
+3. The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle
+Nvidia CEO Jensen Huang testified before Congress that Nvidia plans to change its business model by retaining ownership of advanced AI computing systems supplied to cloud providers to prevent smuggling to China.
+🔗 Source: WIRED AI - https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/
 
-4. Reconstructing molecular structures with AI
-OpenAI and Ligo Biosciences introduced CryoAnalysisBench to test AI models on cryo-EM tasks, showing GPT-6.2 Astra can reconstruct molecular structures comparably to experts.
-🔗 Source: OpenAI - https://openai.com/index/reconstructing-molecular-structures-with-ai
+4. Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee
+House Intelligence Committee lawmakers expressed intense anger and discussed potential criminal investigation following Nvidia CEO Jensen Huang's classified testimony regarding chip smuggling concerns involving China.
+🔗 Source: WIRED AI - https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/
 
-5. Nvidia’s stock gives back its Huang bump entirely
-Nvidia's stock gave up all gains following Jensen Huang's return as CEO amid emerging regulatory export risks and financing pauses for neocloud data center partners.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+5. Easing power grid congestion
+Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained machine learning models designed to help grid operators relieve power grid congestion in milliseconds.
+🔗 Source: Google DeepMind - https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 
-6. Updating the alignment and AI R&D risk assessments from our August Risk Report
-Anthropic published updates to its August Risk Report, raising its assessment of catastrophic risk from model misalignment to low due to increased capabilities in newer internal models.
-🔗 Source: Anthropic News - https://www.anthropic.com/news/risk-report-updates
+6. Elizabeth Warren is sharpening her knives for the AI industry
+Senator Elizabeth Warren laid out AI priorities including potential criminal accountability and jail time for executives, while targeting Nvidia for an investigation as incoming Senate Banking Committee chair.
+🔗 Source: The Verge AI - https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang
 
-7. An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing
-Black Forest Labs acquired Swiss robotics firm Mimic in a nine-figure deal to integrate its AI models into robotic arms. The move targets industrial automation to help Western manufacturing compete with China.
-🔗 Source: WIRED AI - https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/
+7. 10 years: From a landmark paper to one million AI eye screenings
+Google Research celebrated ten years since its landmark paper on diabetic retinopathy detection, noting that its AI model has powered over one million screenings across India, Thailand, and Australia.
+🔗 Source: Google Research - https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/
 
-8. The Open Data Behind Nemotron Models
-NVIDIA released the training data behind its Nemotron 3 and 3.5 models on Hugging Face, highlighting transparency in open-source AI data access.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+8. Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding
+Microsoft announced updates to Azure Document Intelligence and Content Understanding at Ignite 2026, featuring unified branding, a new CLI, and data zone processing.
+🔗 Source: Microsoft Foundry Blog - https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/
 
-9. Training the next Olmo with Google Cloud TPUs
-Ai2 is collaborating with Google Cloud to use Cloud TPUs and MaxText for pretraining the next version of the open Olmo model.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/allenai/google-cloud-neurips
+9. Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.
+Amazon executive Panos Panay announced that the company will launch mobile AI gadgets and explore new form factors like smart glasses next year.
+🔗 Source: Ars Technica AI - https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/
 
-10. The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude
-Apple released HomeView Software Version 27.3, allowing users to talk with third-party AI chatbots including ChatGPT, Gemini, and Claude directly on the smart display.
-🔗 Source: The Verge AI - https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+10. Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets
+Hugging Face introduced hf-s3ream, an open-source tool designed for petabyte-scale streaming data copies from Amazon S3 into Hugging Face storage buckets using HF Jobs.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/hf-s3ream
 
-Be sure to follow our page for tomorrow's update!
+Be sure to follow our page for tomorrow's update on the latest in artificial intelligence.
 
-#AI #ArtificialIntelligence #AINews #TechNews #GoogleAI #DeepMind #NVIDIA #OpenAI #Anthropic #Claude #HuggingFace
+#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #NVIDIA #GoogleAI #DeepMind #Microsoft #HuggingFace
