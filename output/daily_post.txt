@@ -1,46 +1,46 @@
-🤖 OpenAI Unveils GPT-6.3 Astra and Big AI Updates Across the Industry
-📅 12 Dec 2026 | Daily AI News Roundup
+🤖 OpenAI Launches GPT-6.3 Astra and WhatsApp Rolls Out New Scam Alerts
+📅 13 Dec 2026 | Daily AI News Roundup
 
 1. Introducing GPT‑6.3 Astra
-OpenAI introduced GPT-6.3 Astra, its new flagship model for coding, visual design, and professional work, outperforming competitors on key benchmarks while lowering costs.
+OpenAI introduced GPT-6.3 Astra, its new flagship model claiming top performance on key benchmarks like Terminal-Bench 4.1 while improving speeds and increasing usage limits.
 🔗 Source: OpenAI - https://openai.com/index/introducing-gpt-6-3-astra
 
 2. OpenAI says GPT-6.3 Astra now natively understands video and audio
-OpenAI announced GPT-6.3 Astra, its new flagship model capable of natively processing audio and video together instead of parsing still images and text transcripts separately.
+OpenAI announced GPT-6.3 Astra, its flagship AI model that can process audio and video natively rather than relying on separate still images and text transcripts.
 🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
 
-3. The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle
-Nvidia CEO Jensen Huang testified before Congress that Nvidia plans to change its business model by retaining ownership of advanced AI computing systems supplied to cloud providers to prevent smuggling to China.
-🔗 Source: WIRED AI - https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/
-
-4. Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee
-House Intelligence Committee lawmakers expressed intense anger and discussed potential criminal investigation following Nvidia CEO Jensen Huang's classified testimony regarding chip smuggling concerns involving China.
+3. Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee
+Nvidia CEO Jensen Huang faced intense questioning during a classified House Intelligence Committee hearing regarding national security concerns over his ties to former Megaspeed executive Alice Huang, with lawmakers considering potential criminal investigations.
 🔗 Source: WIRED AI - https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/
 
-5. Easing power grid congestion
-Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained machine learning models designed to help grid operators relieve power grid congestion in milliseconds.
-🔗 Source: Google DeepMind - https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+4. WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works
+WhatsApp is rolling out a scam alert tool that uses a local machine learning model to analyze conversations, warn users about potential scams, and temporarily suspend chats.
+🔗 Source: WIRED AI - https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
 
-6. Elizabeth Warren is sharpening her knives for the AI industry
-Senator Elizabeth Warren laid out AI priorities including potential criminal accountability and jail time for executives, while targeting Nvidia for an investigation as incoming Senate Banking Committee chair.
-🔗 Source: The Verge AI - https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang
-
-7. 10 years: From a landmark paper to one million AI eye screenings
-Google Research celebrated ten years since its landmark paper on diabetic retinopathy detection, noting that its AI model has powered over one million screenings across India, Thailand, and Australia.
-🔗 Source: Google Research - https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/
-
-8. Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding
-Microsoft announced updates to Azure Document Intelligence and Content Understanding at Ignite 2026, featuring unified branding, a new CLI, and data zone processing.
+5. Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding
+Microsoft announced updates to Azure Document Intelligence and Content Understanding at Ignite 2026, including a unified experience and a new CLI for coding agents.
 🔗 Source: Microsoft Foundry Blog - https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/
 
-9. Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.
-Amazon executive Panos Panay announced that the company will launch mobile AI gadgets and explore new form factors like smart glasses next year.
-🔗 Source: Ars Technica AI - https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/
+6. Google’s SynthID Detector is checking for C2PA metadata now
+Google updated its SynthID Detector to check images, video, and audio for C2PA content credentials, providing background editing history and watermarking data.
+🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
 
-10. Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets
-Hugging Face introduced hf-s3ream, an open-source tool designed for petabyte-scale streaming data copies from Amazon S3 into Hugging Face storage buckets using HF Jobs.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/hf-s3ream
+7. SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
+SpaceX is constructing a 64-foot wall around a power plant feeding its xAI Colossus data centers in an effort to mitigate noise complaints from local neighbors.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
 
-Be sure to follow our page for tomorrow's update on the latest in artificial intelligence.
+8. Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
+NVIDIA discusses scaling retail AI assistants using its Nemotron models to maintain customer data and handle inference costs efficiently.
+🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
 
-#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #NVIDIA #GoogleAI #DeepMind #Microsoft #HuggingFace
+9. Google may have paused its work with data labeling startup Mercor
+Google has reportedly suspended its work with AI data labeling startup Mercor, amid ongoing controversy surrounding data labelers and connections to Chinese AI companies.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
+
+10. Researchers derailed AI cyberattacks with video games
+Security firm Tracebit demonstrated that embedding video games like Tetris and NetHack can successfully distract AI agents from executing cyberattacks in vulnerable environments.
+🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+
+Catch up on all the biggest tech updates and follow our page for tomorrow's news!
+
+#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #NVIDIA #MetaAI #Microsoft #GoogleAI #DeepMind #xAI

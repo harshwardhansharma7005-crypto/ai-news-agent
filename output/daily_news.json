@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-12T12:38:49+05:30",
+  "generated_at_ist": "2026-12-13T11:10:30+05:30",
   "story_count": 10,
   "stories": [
     {
@@ -10,9 +10,9 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "published_utc": "2026-12-11T19:00:00+00:00",
       "significance": 9,
-      "score": 103.0,
+      "score": 97.3,
       "verification": "article page",
-      "explanation": "OpenAI introduced GPT-6.3 Astra, its new flagship model for coding, visual design, and professional work, outperforming competitors on key benchmarks while lowering costs."
+      "explanation": "OpenAI introduced GPT-6.3 Astra, its new flagship model claiming top performance on key benchmarks like Terminal-Bench 4.1 while improving speeds and increasing usage limits."
     },
     {
       "rank": 2,
@@ -22,105 +22,105 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "published_utc": "2026-12-11T19:00:00+00:00",
       "significance": 9,
-      "score": 97.0,
+      "score": 91.3,
       "verification": "article page",
-      "explanation": "OpenAI announced GPT-6.3 Astra, its new flagship model capable of natively processing audio and video together instead of parsing still images and text transcripts separately."
+      "explanation": "OpenAI announced GPT-6.3 Astra, its flagship AI model that can process audio and video natively rather than relying on separate still images and text transcripts."
     },
     {
       "rank": 3,
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "company": "NVIDIA",
-      "source": "WIRED AI",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "published_utc": "2026-12-11T00:00:13+00:00",
-      "significance": 8,
-      "score": 82.2,
-      "verification": "article page",
-      "explanation": "Nvidia CEO Jensen Huang testified before Congress that Nvidia plans to change its business model by retaining ownership of advanced AI computing systems supplied to cloud providers to prevent smuggling to China."
-    },
-    {
-      "rank": 4,
       "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
       "company": "NVIDIA",
       "source": "WIRED AI",
       "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
       "published_utc": "2026-12-10T23:21:20+00:00",
       "significance": 8,
-      "score": 82.1,
+      "score": 80.0,
       "verification": "article page",
-      "explanation": "House Intelligence Committee lawmakers expressed intense anger and discussed potential criminal investigation following Nvidia CEO Jensen Huang's classified testimony regarding chip smuggling concerns involving China."
+      "explanation": "Nvidia CEO Jensen Huang faced intense questioning during a classified House Intelligence Committee hearing regarding national security concerns over his ties to former Megaspeed executive Alice Huang, with lawmakers considering potential criminal investigations."
+    },
+    {
+      "rank": 4,
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "company": "Meta",
+      "source": "WIRED AI",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "published_utc": "2026-12-12T10:30:00+00:00",
+      "significance": 7,
+      "score": 75.2,
+      "verification": "article page",
+      "explanation": "WhatsApp is rolling out a scam alert tool that uses a local machine learning model to analyze conversations, warn users about potential scams, and temporarily suspend chats."
     },
     {
       "rank": 5,
-      "title": "Easing power grid congestion",
-      "company": "Google",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "published_utc": "2026-12-11T14:59:34+00:00",
-      "significance": 7,
-      "score": 82.0,
-      "verification": "article page",
-      "explanation": "Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained machine learning models designed to help grid operators relieve power grid congestion in milliseconds."
-    },
-    {
-      "rank": 6,
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "company": "Other",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "published_utc": "2026-12-11T13:00:00+00:00",
-      "significance": 7,
-      "score": 75.5,
-      "verification": "article page",
-      "explanation": "Senator Elizabeth Warren laid out AI priorities including potential criminal accountability and jail time for executives, while targeting Nvidia for an investigation as incoming Senate Banking Committee chair."
-    },
-    {
-      "rank": 7,
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "company": "Google",
-      "source": "Google Research",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "published_utc": "2026-12-11T17:00:02+00:00",
-      "significance": 6,
-      "score": 72.5,
-      "verification": "article page",
-      "explanation": "Google Research celebrated ten years since its landmark paper on diabetic retinopathy detection, noting that its AI model has powered over one million screenings across India, Thailand, and Australia."
-    },
-    {
-      "rank": 8,
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
       "company": "Microsoft",
       "source": "Microsoft Foundry Blog",
       "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
       "published_utc": "2026-12-11T17:05:24+00:00",
-      "significance": 5,
-      "score": 62.5,
-      "verification": "article page",
-      "explanation": "Microsoft announced updates to Azure Document Intelligence and Content Understanding at Ignite 2026, featuring unified branding, a new CLI, and data zone processing."
-    },
-    {
-      "rank": 9,
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "company": "Other",
-      "source": "Ars Technica AI",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "published_utc": "2026-12-10T19:48:22+00:00",
       "significance": 6,
-      "score": 61.2,
+      "score": 66.9,
       "verification": "article page",
-      "explanation": "Amazon executive Panos Panay announced that the company will launch mobile AI gadgets and explore new form factors like smart glasses next year."
+      "explanation": "Microsoft announced updates to Azure Document Intelligence and Content Understanding at Ignite 2026, including a unified experience and a new CLI for coding agents."
     },
     {
-      "rank": 10,
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "company": "Hugging Face",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "published_utc": "2026-12-11T00:00:00+00:00",
+      "rank": 6,
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "company": "Google",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "published_utc": "2026-12-11T23:13:05+00:00",
+      "significance": 6,
+      "score": 62.4,
+      "verification": "article page",
+      "explanation": "Google updated its SynthID Detector to check images, video, and audio for C2PA content credentials, providing background editing history and watermarking data."
+    },
+    {
+      "rank": 7,
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "company": "xAI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published_utc": "2026-12-11T20:57:05+00:00",
+      "significance": 6,
+      "score": 61.8,
+      "verification": "article page",
+      "explanation": "SpaceX is constructing a 64-foot wall around a power plant feeding its xAI Colossus data centers in an effort to mitigate noise complaints from local neighbors."
+    },
+    {
+      "rank": 8,
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "company": "NVIDIA",
+      "source": "NVIDIA Developer Blog",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "published_utc": "2026-12-11T22:35:56+00:00",
       "significance": 5,
       "score": 58.2,
       "verification": "article page",
-      "explanation": "Hugging Face introduced hf-s3ream, an open-source tool designed for petabyte-scale streaming data copies from Amazon S3 into Hugging Face storage buckets using HF Jobs."
+      "explanation": "NVIDIA discusses scaling retail AI assistants using its Nemotron models to maintain customer data and handle inference costs efficiently."
+    },
+    {
+      "rank": 9,
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "company": "Google",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published_utc": "2026-12-12T20:50:56+00:00",
+      "significance": 5,
+      "score": 57.8,
+      "verification": "article page",
+      "explanation": "Google has reportedly suspended its work with AI data labeling startup Mercor, amid ongoing controversy surrounding data labelers and connections to Chinese AI companies."
+    },
+    {
+      "rank": 10,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "company": "Other",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published_utc": "2026-12-12T19:13:02+00:00",
+      "significance": 5,
+      "score": 57.4,
+      "verification": "article page",
+      "explanation": "Security firm Tracebit demonstrated that embedding video games like Tetris and NetHack can successfully distract AI agents from executing cyberattacks in vulnerable environments."
     }
   ]
 }
