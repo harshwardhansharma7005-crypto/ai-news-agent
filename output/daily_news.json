@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-13T11:10:30+05:30",
+  "generated_at_ist": "2026-12-14T10:41:22+05:30",
   "story_count": 10,
   "stories": [
     {
@@ -10,117 +10,117 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "published_utc": "2026-12-11T19:00:00+00:00",
       "significance": 9,
-      "score": 97.3,
+      "score": 96.0,
       "verification": "article page",
-      "explanation": "OpenAI introduced GPT-6.3 Astra, its new flagship model claiming top performance on key benchmarks like Terminal-Bench 4.1 while improving speeds and increasing usage limits."
+      "explanation": "OpenAI introduced GPT-6.3 Astra, its new flagship model claiming higher benchmark scores than competitors at lower costs, while increasing usage limits and API speeds."
     },
     {
       "rank": 2,
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "company": "OpenAI",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "published_utc": "2026-12-11T19:00:00+00:00",
-      "significance": 9,
-      "score": 91.3,
+      "title": "Easing power grid congestion",
+      "company": "Google",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "published_utc": "2026-12-11T14:59:34+00:00",
+      "significance": 8,
+      "score": 86.0,
       "verification": "article page",
-      "explanation": "OpenAI announced GPT-6.3 Astra, its flagship AI model that can process audio and video natively rather than relying on separate still images and text transcripts."
+      "explanation": "Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained machine learning models designed to help power grid operators relieve power congestion in milliseconds."
     },
     {
       "rank": 3,
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "company": "NVIDIA",
-      "source": "WIRED AI",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "published_utc": "2026-12-10T23:21:20+00:00",
-      "significance": 8,
-      "score": 80.0,
+      "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
+      "company": "Microsoft",
+      "source": "Microsoft Foundry Blog",
+      "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+      "published_utc": "2026-12-11T17:05:24+00:00",
+      "significance": 7,
+      "score": 76.0,
       "verification": "article page",
-      "explanation": "Nvidia CEO Jensen Huang faced intense questioning during a classified House Intelligence Committee hearing regarding national security concerns over his ties to former Megaspeed executive Alice Huang, with lawmakers considering potential criminal investigations."
+      "explanation": "Microsoft announced updates to Azure Document Intelligence and Content Understanding at Microsoft Ignite 2026, including a unified product experience, new CLI, and GA data zone processing."
     },
     {
       "rank": 4,
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "company": "Google",
+      "source": "WIRED AI",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "published_utc": "2026-12-13T11:30:00+00:00",
+      "significance": 7,
+      "score": 75.6,
+      "verification": "article page",
+      "explanation": "Google released Nano Banana 3, an image model focused on precision tuning, lighting adjustments, layer separation, and text editing for real and generated images."
+    },
+    {
+      "rank": 5,
       "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
       "company": "Meta",
       "source": "WIRED AI",
       "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
       "published_utc": "2026-12-12T10:30:00+00:00",
       "significance": 7,
-      "score": 75.2,
+      "score": 70.0,
       "verification": "article page",
-      "explanation": "WhatsApp is rolling out a scam alert tool that uses a local machine learning model to analyze conversations, warn users about potential scams, and temporarily suspend chats."
-    },
-    {
-      "rank": 5,
-      "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
-      "company": "Microsoft",
-      "source": "Microsoft Foundry Blog",
-      "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
-      "published_utc": "2026-12-11T17:05:24+00:00",
-      "significance": 6,
-      "score": 66.9,
-      "verification": "article page",
-      "explanation": "Microsoft announced updates to Azure Document Intelligence and Content Understanding at Ignite 2026, including a unified experience and a new CLI for coding agents."
+      "explanation": "WhatsApp is rolling out a scam alert feature powered by a local machine learning model to detect potential scams from unknown senders and temporarily suspend chats."
     },
     {
       "rank": 6,
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "company": "Google",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "published_utc": "2026-12-11T23:13:05+00:00",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "company": "Other",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published_utc": "2026-12-13T15:00:00+00:00",
       "significance": 6,
-      "score": 62.4,
+      "score": 66.5,
       "verification": "article page",
-      "explanation": "Google updated its SynthID Detector to check images, video, and audio for C2PA content credentials, providing background editing history and watermarking data."
+      "explanation": "Researchers at Tracebit found that embedding classic video games like Tetris in an AWS environment successfully distracted offensive AI agents, resulting in 21% fewer completed objectives."
     },
     {
       "rank": 7,
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "company": "xAI",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "published_utc": "2026-12-11T20:57:05+00:00",
-      "significance": 6,
-      "score": 61.8,
-      "verification": "article page",
-      "explanation": "SpaceX is constructing a 64-foot wall around a power plant feeding its xAI Colossus data centers in an effort to mitigate noise complaints from local neighbors."
-    },
-    {
-      "rank": 8,
       "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
       "company": "NVIDIA",
       "source": "NVIDIA Developer Blog",
       "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
       "published_utc": "2026-12-11T22:35:56+00:00",
-      "significance": 5,
-      "score": 58.2,
+      "significance": 6,
+      "score": 66.0,
       "verification": "article page",
-      "explanation": "NVIDIA discusses scaling retail AI assistants using its Nemotron models to maintain customer data and handle inference costs efficiently."
+      "explanation": "NVIDIA discusses using its Nemotron models to scale retailer-owned AI assistants, helping brands manage customer relationships and handle high-volume inference demands affordably."
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Google may have paused its work with data labeling startup Mercor",
       "company": "Google",
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "published_utc": "2026-12-12T20:50:56+00:00",
-      "significance": 5,
-      "score": 57.8,
+      "significance": 6,
+      "score": 61.9,
       "verification": "article page",
-      "explanation": "Google has reportedly suspended its work with AI data labeling startup Mercor, amid ongoing controversy surrounding data labelers and connections to Chinese AI companies."
+      "explanation": "Google has reportedly suspended its work with data labeling startup Mercor, though sources indicated the decision was unrelated to recent accusations concerning Mercor's business in China."
+    },
+    {
+      "rank": 9,
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "company": "OpenAI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published_utc": "2026-12-12T18:00:00+00:00",
+      "significance": 6,
+      "score": 61.2,
+      "verification": "article page",
+      "explanation": "Former safety employees from Anthropic and OpenAI have joined advocacy nonprofits like Encode to push lawmakers for legislation regulating frontier AI development."
     },
     {
       "rank": 10,
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "company": "Other",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "company": "OpenAI",
       "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "published_utc": "2026-12-12T19:13:02+00:00",
-      "significance": 5,
-      "score": 57.4,
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published_utc": "2026-12-12T17:24:57+00:00",
+      "significance": 6,
+      "score": 61.1,
       "verification": "article page",
-      "explanation": "Security firm Tracebit demonstrated that embedding video games like Tetris and NetHack can successfully distract AI agents from executing cyberattacks in vulnerable environments."
+      "explanation": "OpenAI released technical metrics revealing that a single ChatGPT query uses a median of 0.33 watt-hours of energy, prompting criticism over the broader environmental impact on communities."
     }
   ]
 }

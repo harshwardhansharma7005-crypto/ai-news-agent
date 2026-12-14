@@ -1,46 +1,46 @@
-🤖 OpenAI Launches GPT-6.3 Astra and WhatsApp Rolls Out New Scam Alerts
-📅 13 Dec 2026 | Daily AI News Roundup
+🤖 OpenAI Launches GPT-6.3 Astra and New AI Updates Shape the Tech Industry
+📅 14 Dec 2026 | Daily AI News Roundup
 
 1. Introducing GPT‑6.3 Astra
-OpenAI introduced GPT-6.3 Astra, its new flagship model claiming top performance on key benchmarks like Terminal-Bench 4.1 while improving speeds and increasing usage limits.
+OpenAI introduced GPT-6.3 Astra, its new flagship model claiming higher benchmark scores than competitors at lower costs, while increasing usage limits and API speeds.
 🔗 Source: OpenAI - https://openai.com/index/introducing-gpt-6-3-astra
 
-2. OpenAI says GPT-6.3 Astra now natively understands video and audio
-OpenAI announced GPT-6.3 Astra, its flagship AI model that can process audio and video natively rather than relying on separate still images and text transcripts.
-🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+2. Easing power grid congestion
+Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained machine learning models designed to help power grid operators relieve power congestion in milliseconds.
+🔗 Source: Google DeepMind - https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 
-3. Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee
-Nvidia CEO Jensen Huang faced intense questioning during a classified House Intelligence Committee hearing regarding national security concerns over his ties to former Megaspeed executive Alice Huang, with lawmakers considering potential criminal investigations.
-🔗 Source: WIRED AI - https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/
-
-4. WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works
-WhatsApp is rolling out a scam alert tool that uses a local machine learning model to analyze conversations, warn users about potential scams, and temporarily suspend chats.
-🔗 Source: WIRED AI - https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
-
-5. Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding
-Microsoft announced updates to Azure Document Intelligence and Content Understanding at Ignite 2026, including a unified experience and a new CLI for coding agents.
+3. Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding
+Microsoft announced updates to Azure Document Intelligence and Content Understanding at Microsoft Ignite 2026, including a unified product experience, new CLI, and GA data zone processing.
 🔗 Source: Microsoft Foundry Blog - https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/
 
-6. Google’s SynthID Detector is checking for C2PA metadata now
-Google updated its SynthID Detector to check images, video, and audio for C2PA content credentials, providing background editing history and watermarking data.
-🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+4. I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here
+Google released Nano Banana 3, an image model focused on precision tuning, lighting adjustments, layer separation, and text editing for real and generated images.
+🔗 Source: WIRED AI - https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/
 
-7. SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
-SpaceX is constructing a 64-foot wall around a power plant feeding its xAI Colossus data centers in an effort to mitigate noise complaints from local neighbors.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+5. WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works
+WhatsApp is rolling out a scam alert feature powered by a local machine learning model to detect potential scams from unknown senders and temporarily suspend chats.
+🔗 Source: WIRED AI - https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
 
-8. Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
-NVIDIA discusses scaling retail AI assistants using its Nemotron models to maintain customer data and handle inference costs efficiently.
+6. Researchers found that video games like Tetris can hinder AI cyberattacks
+Researchers at Tracebit found that embedding classic video games like Tetris in an AWS environment successfully distracted offensive AI agents, resulting in 21% fewer completed objectives.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
+
+7. Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
+NVIDIA discusses using its Nemotron models to scale retailer-owned AI assistants, helping brands manage customer relationships and handle high-volume inference demands affordably.
 🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
 
-9. Google may have paused its work with data labeling startup Mercor
-Google has reportedly suspended its work with AI data labeling startup Mercor, amid ongoing controversy surrounding data labelers and connections to Chinese AI companies.
+8. Google may have paused its work with data labeling startup Mercor
+Google has reportedly suspended its work with data labeling startup Mercor, though sources indicated the decision was unrelated to recent accusations concerning Mercor's business in China.
 🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
 
-10. Researchers derailed AI cyberattacks with video games
-Security firm Tracebit demonstrated that embedding video games like Tetris and NetHack can successfully distract AI agents from executing cyberattacks in vulnerable environments.
-🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+9. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+Former safety employees from Anthropic and OpenAI have joined advocacy nonprofits like Encode to push lawmakers for legislation regulating frontier AI development.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
 
-Catch up on all the biggest tech updates and follow our page for tomorrow's news!
+10. OpenAI’s new water and power numbers are missing the big picture
+OpenAI released technical metrics revealing that a single ChatGPT query uses a median of 0.33 watt-hours of energy, prompting criticism over the broader environmental impact on communities.
+🔗 Source: The Verge AI - https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 
-#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #NVIDIA #MetaAI #Microsoft #GoogleAI #DeepMind #xAI
+Follow us to stay updated on all the latest AI news tomorrow!
+
+#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #GoogleAI #DeepMind #Microsoft #MetaAI #NVIDIA
