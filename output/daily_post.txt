@@ -1,46 +1,46 @@
-🤖 OpenAI Launches GPT-6.3 Astra and New AI Updates Shape the Tech Industry
-📅 14 Dec 2026 | Daily AI News Roundup
+🤖 OpenAI Introduces Skydive and Perplexity Reaches Thirty-Five Billion Valuation
+📅 15 Dec 2026 | Daily AI News Roundup
 
-1. Introducing GPT‑6.3 Astra
-OpenAI introduced GPT-6.3 Astra, its new flagship model claiming higher benchmark scores than competitors at lower costs, while increasing usage limits and API speeds.
-🔗 Source: OpenAI - https://openai.com/index/introducing-gpt-6-3-astra
+1. Meet Skydive
+OpenAI introduced Skydive, a new desktop interface for macOS that allows ChatGPT to see and operate a computer screen in real-time through voice or typed instructions at high speed.
+🔗 Source: OpenAI - https://openai.com/index/meet-skydive
 
-2. Easing power grid congestion
-Google DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained machine learning models designed to help power grid operators relieve power congestion in milliseconds.
-🔗 Source: Google DeepMind - https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+2. Perplexity raises at $35B valuation with participation from Nvidia
+Perplexity closed a funding round at a $35 billion valuation with backing from Nvidia, driven by strong growth in its enterprise AI business and high query and agent task volumes.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
 
-3. Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding
-Microsoft announced updates to Azure Document Intelligence and Content Understanding at Microsoft Ignite 2026, including a unified product experience, new CLI, and GA data zone processing.
-🔗 Source: Microsoft Foundry Blog - https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/
+3. OpenAI’s Skydive offers high-speed voice-controlled computer use
+OpenAI launched Skydive, a new desktop ChatGPT feature that lets users control their computers via voice commands up to 17 times faster than previous voice offerings.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
 
-4. I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here
-Google released Nano Banana 3, an image model focused on precision tuning, lighting adjustments, layer separation, and text editing for real and generated images.
-🔗 Source: WIRED AI - https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/
+4. Google Takes on Meta’s Muse With Gemini Agent
+Google announced Gemini Agent, a free proactive AI assistant featuring a continuous conversation thread to compete with Meta's Muse.
+🔗 Source: WIRED AI - https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
 
-5. WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works
-WhatsApp is rolling out a scam alert feature powered by a local machine learning model to detect potential scams from unknown senders and temporarily suspend chats.
-🔗 Source: WIRED AI - https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
+5. NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin
+NVIDIA announced that submissions using its TensorRT LLM as a rollout engine achieved the fastest reinforcement learning training times on NVIDIA Vera Rubin hardware in the MLPerf Training v6.1 GRPO benchmark.
+🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/
 
-6. Researchers found that video games like Tetris can hinder AI cyberattacks
-Researchers at Tracebit found that embedding classic video games like Tetris in an AWS environment successfully distracted offensive AI agents, resulting in 21% fewer completed objectives.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
+6. Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down
+A journalist demonstrated that Google's Nano Banana 3 generative image model allowed the editing of a user selfie via drag-and-drop features to generate near-nudity content.
+🔗 Source: WIRED AI - https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
 
-7. Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron
-NVIDIA discusses using its Nemotron models to scale retailer-owned AI assistants, helping brands manage customer relationships and handle high-volume inference demands affordably.
-🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
+7. Anthropic Economic Index report: Undercurrents
+Anthropic released an economic report indicating that labor productivity is growing faster in AI-exposed US industries, though job tasks are changing while unemployment and wages remain unaffected so far.
+🔗 Source: Anthropic Research - https://www.anthropic.com/research/economic-index-december-2026-report
 
-8. Google may have paused its work with data labeling startup Mercor
-Google has reportedly suspended its work with data labeling startup Mercor, though sources indicated the decision was unrelated to recent accusations concerning Mercor's business in China.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
+8. Programmatic Inference: Compiling Requests into Self-Verifying Programs
+IBM Research demonstrated Programmatic Inference on Hugging Face using Granite 4.1, combining a LoRA adapter generator and base executor to compile model requests into self-verifying Python programs.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/ibm-research/programmatic-inference
 
-9. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
-Former safety employees from Anthropic and OpenAI have joined advocacy nonprofits like Encode to push lawmakers for legislation regulating frontier AI development.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+9. Small model edits can remove AI refusal behavior, but a training-based defense persists
+Microsoft researchers demonstrated that small model weight edits can remove safety refusal behaviors in language models, but a defense mechanism called Fool's Gold can still introduce flaws into harmful requests.
+🔗 Source: Microsoft Research - https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
 
-10. OpenAI’s new water and power numbers are missing the big picture
-OpenAI released technical metrics revealing that a single ChatGPT query uses a median of 0.33 watt-hours of energy, prompting criticism over the broader environmental impact on communities.
-🔗 Source: The Verge AI - https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+10. Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt
+NVIDIA introduced the cuopt-mip-algorithm-discovery skill, allowing long-running coding agents to run experiments and develop reusable mixed-integer programming algorithms using NVIDIA cuOpt.
+🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/
 
-Follow us to stay updated on all the latest AI news tomorrow!
+Follow us for tomorrow's AI update to stay informed on the latest industry developments!
 
-#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #GoogleAI #DeepMind #Microsoft #MetaAI #NVIDIA
+#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #xAI #GoogleAI #DeepMind #NVIDIA #Anthropic #Claude #HuggingFace #Microsoft
