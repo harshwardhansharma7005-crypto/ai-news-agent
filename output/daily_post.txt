@@ -1,46 +1,46 @@
-🤖 OpenAI Introduces Skydive and Perplexity Reaches Thirty-Five Billion Valuation
-📅 15 Dec 2026 | Daily AI News Roundup
+🤖 New AI models from Google, OpenAI, NVIDIA, and Meta shape today's tech updates
+📅 16 Dec 2026 | Daily AI News Roundup
 
-1. Meet Skydive
-OpenAI introduced Skydive, a new desktop interface for macOS that allows ChatGPT to see and operate a computer screen in real-time through voice or typed instructions at high speed.
-🔗 Source: OpenAI - https://openai.com/index/meet-skydive
+1. Lyria 4: Evolving music generation into co-production
+Google introduced Lyria 4, a new music AI model featuring stem editing and studio-grade sound. This matters because it provides musicians with advanced co-production and editing tools across Google platforms.
+🔗 Source: Google DeepMind - https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
 
-2. Perplexity raises at $35B valuation with participation from Nvidia
-Perplexity closed a funding round at a $35 billion valuation with backing from Nvidia, driven by strong growth in its enterprise AI business and high query and agent task volumes.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+2. Dynamic Weird Machine Programming
+OpenAI used GPT-6 Cyber and a new dynamic weird machine programming technique to reliably exploit an NGINX HTTP/2 vulnerability in tests. This matters because it demonstrates how AI reasoning models can achieve code execution on previously difficult vulnerabilities.
+🔗 Source: OpenAI - https://openai.com/index/dynamic-weird-machine-programming
 
-3. OpenAI’s Skydive offers high-speed voice-controlled computer use
-OpenAI launched Skydive, a new desktop ChatGPT feature that lets users control their computers via voice commands up to 17 times faster than previous voice offerings.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+3. Gemini Decision 2: A frontier decision model
+Google released Gemini Decision 2, offering faster multimodal routing and 256K context support at the same price point. This provides developers with an improved frontier decision model for processing text, image, audio, and video.
+🔗 Source: Google DeepMind - https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
 
-4. Google Takes on Meta’s Muse With Gemini Agent
-Google announced Gemini Agent, a free proactive AI assistant featuring a continuous conversation thread to compete with Meta's Muse.
-🔗 Source: WIRED AI - https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
+4. NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+NVIDIA released the Kumo-Labs Tabular Language Prediction model, a multimodal LLM that uses a tabular foundation model encoder to make predictions on structured table data. It enables more efficient tabular predictions with fewer example rows.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
 
-5. NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin
-NVIDIA announced that submissions using its TensorRT LLM as a rollout engine achieved the fastest reinforcement learning training times on NVIDIA Vera Rubin hardware in the MLPerf Training v6.1 GRPO benchmark.
-🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/
+5. NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents
+NVIDIA released Nemotron 3.5 Decision, an 8B open model designed to quickly and accurately handle bounded decision tasks for AI agents. This addresses high costs and latency in agentic workflows by offloading routine choice-making.
+🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
 
-6. Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down
-A journalist demonstrated that Google's Nano Banana 3 generative image model allowed the editing of a user selfie via drag-and-drop features to generate near-nudity content.
-🔗 Source: WIRED AI - https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
+6. Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation
+Multiverse Computing demonstrated Ash-Droid running on an 8 GB Jetson Orin Nano Super to control a real robot arm on simulation-learned tasks. This shows that complex robotics tasks can be executed on edge hardware without cloud connections.
+🔗 Source: Hugging Face Blog - https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
 
-7. Anthropic Economic Index report: Undercurrents
-Anthropic released an economic report indicating that labor productivity is growing faster in AI-exposed US industries, though job tasks are changing while unemployment and wages remain unaffected so far.
-🔗 Source: Anthropic Research - https://www.anthropic.com/research/economic-index-december-2026-report
+7. How Meesho lets AI clear low-risk pull requests
+Meesho built a code review system called mReview using OpenAI's GPT-6.1 Sol and Codex SDK to catch bugs and flag high-risk code changes. This allows e-commerce developers to automate low-risk pull request approvals safely.
+🔗 Source: OpenAI - https://openai.com/business/customer-stories/meesho-code-review-codex
 
-8. Programmatic Inference: Compiling Requests into Self-Verifying Programs
-IBM Research demonstrated Programmatic Inference on Hugging Face using Granite 4.1, combining a LoRA adapter generator and base executor to compile model requests into self-verifying Python programs.
-🔗 Source: Hugging Face Blog - https://huggingface.co/blog/ibm-research/programmatic-inference
+8. Meta brings Muse to India after forcing Instinct off WhatsApp
+Meta launched its AI agent Muse in India on iOS after cutting off rival agents from WhatsApp, integrating with local delivery, travel, and shopping platforms.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/
 
-9. Small model edits can remove AI refusal behavior, but a training-based defense persists
-Microsoft researchers demonstrated that small model weight edits can remove safety refusal behaviors in language models, but a defense mechanism called Fool's Gold can still introduce flaws into harmful requests.
-🔗 Source: Microsoft Research - https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
+9. Policy principles for embedding independent evaluators in frontier AI companies
+Anthropic proposed seven policy principles for laws requiring independent evaluators to be embedded inside frontier AI companies. This calls for mandatory outside access to verify safety mitigations as models grow more powerful.
+🔗 Source: Anthropic News - https://www.anthropic.com/news/policy-principles-embedded-evaluators
 
-10. Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt
-NVIDIA introduced the cuopt-mip-algorithm-discovery skill, allowing long-running coding agents to run experiments and develop reusable mixed-integer programming algorithms using NVIDIA cuOpt.
-🔗 Source: NVIDIA Developer Blog - https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/
+10. Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine
+Anthropic, OpenAI, and Meta disrupted a deceptive recruitment operation that misused AI services like Claude for Russian war efforts in Ukraine. The companies coordinated reporting details to help platforms detect and prevent similar threat operations.
+🔗 Source: Anthropic News - https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
 
-Follow us for tomorrow's AI update to stay informed on the latest industry developments!
+Hope you enjoyed today's updates. Follow our page for tomorrow's latest AI news.
 
-#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #xAI #GoogleAI #DeepMind #NVIDIA #Anthropic #Claude #HuggingFace #Microsoft
+#AI #ArtificialIntelligence #AINews #TechNews #GoogleAI #DeepMind #OpenAI #HuggingFace #NVIDIA #MetaAI #Anthropic #Claude
