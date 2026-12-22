@@ -1,18 +1,18 @@
 {
-  "generated_at_ist": "2026-12-22T03:39:52+05:30",
+  "generated_at_ist": "2026-12-23T01:58:29+05:30",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "company": "NVIDIA",
-      "source": "WIRED AI",
-      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "published_utc": "2026-12-21T21:52:38+00:00",
-      "significance": 9,
-      "score": 99.9,
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "company": "Other",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "published_utc": "2026-12-22T17:20:26+00:00",
+      "significance": 8,
+      "score": 89.2,
       "verification": "article page",
-      "explanation": "The US Congress passed the Export Controls Modernization Act to restrict China's access to advanced AI chips and semiconductor machinery, limiting executive oversight."
+      "explanation": "The U.S. Congress unanimously passed a sweeping package of AI chip export controls, including the AI OVERWATCH Act, complicating trade relations with China."
     },
     {
       "rank": 2,
@@ -22,105 +22,105 @@
       "url": "https://openai.com/index/voyager",
       "published_utc": "2026-12-21T14:00:00+00:00",
       "significance": 8,
-      "score": 94.0,
+      "score": 88.4,
       "verification": "article page",
-      "explanation": "OpenAI launched OpenAI Voyager, a new program giving companies and researchers access to advanced AI capabilities like the GPT-Ada model to solve complex engineering and design problems."
+      "explanation": "OpenAI introduced 'OpenAI Voyager,' a new program providing companies and researchers access to its frontier models, starting with a model named GPT-Ada designed for complex technical and creative tasks."
     },
     {
       "rank": 3,
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "company": "OpenAI",
       "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_utc": "2026-12-21T00:00:00+00:00",
-      "significance": 8,
-      "score": 90.5,
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_utc": "2026-12-22T19:00:00+00:00",
+      "significance": 7,
+      "score": 85.6,
       "verification": "article page",
-      "explanation": "OpenAI introduced GPT-6.2 Cyber, a new cybersecurity model for vulnerability research and binary reverse engineering, while expanding access to other general-purpose models for security tasks."
+      "explanation": "OpenAI released an update to ChatGPT for Financial Services powered by the GPT-6.3 Astra model, adding stronger financial reasoning, company screening tools, and integrated financial data from LSEG and Grata Intelligence."
     },
     {
       "rank": 4,
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "company": "Anthropic",
-      "source": "Anthropic News",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "published_utc": "2026-12-21T00:00:00+00:00",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "company": "NVIDIA",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published_utc": "2026-12-21T23:05:26+00:00",
       "significance": 8,
-      "score": 90.5,
+      "score": 84.7,
       "verification": "article page",
-      "explanation": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6, offering enhanced intelligence, reasoning, coding, and vision capabilities at the same price as previous versions."
+      "explanation": "Congress passed three bills to restrict the export of advanced AI chips to foreign adversaries following a security scandal involving Nvidia's CEO."
     },
     {
       "rank": 5,
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "company": "Anthropic",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "published_utc": "2026-12-21T19:00:00+00:00",
-      "significance": 8,
-      "score": 89.2,
+      "title": "Bringing real-time security oversight to AI agents",
+      "company": "Google",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_utc": "2026-12-22T14:02:46+00:00",
+      "significance": 6,
+      "score": 74.4,
       "verification": "article page",
-      "explanation": "Anthropic introduced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, while implementing new restrictions to block its models from assisting with certain forms of AI research."
+      "explanation": "Google DeepMind shared an early assessment and technical white paper regarding its built-in security oversight agent designed to defend autonomous AI agents against prompt injection attacks."
     },
     {
       "rank": 6,
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "company": "NVIDIA",
-      "source": "WIRED AI",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "published_utc": "2026-12-21T10:45:00+00:00",
-      "significance": 7,
-      "score": 77.1,
-      "verification": "article page",
-      "explanation": "Huawei showcased its Atlas 950 system using custom AI models and Ascend chips as part of its effort to advance China's AI capabilities amid US sanctions."
-    },
-    {
-      "rank": 7,
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "company": "Hugging Face",
       "source": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "published_utc": "2026-12-21T18:12:39+00:00",
       "significance": 6,
-      "score": 75.0,
+      "score": 69.4,
       "verification": "article page",
-      "explanation": "Liquid AI released the LFM3-DFlash2 speculative-decoding draft model family on Hugging Face, designed to speed up decoding on laptops and phones."
+      "explanation": "Liquid AI released the LFM3-DFlash2 speculative-decoding draft model family on Hugging Face, enabling significantly faster decoding speeds on edge devices like laptops and phones."
+    },
+    {
+      "rank": 7,
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "company": "Anthropic",
+      "source": "WIRED AI",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "published_utc": "2026-12-22T18:00:43+00:00",
+      "significance": 6,
+      "score": 69.4,
+      "verification": "article page",
+      "explanation": "Anthropic reported that its OSS Scanner tool has enrolled hundreds of open-source projects and successfully helped maintainers patch thousands of reported software vulnerabilities."
     },
     {
       "rank": 8,
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "company": "Other",
-      "source": "Ars Technica AI",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "published_utc": "2026-12-21T20:29:59+00:00",
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "company": "Meta",
+      "source": "Meta Engineering",
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "published_utc": "2026-12-21T17:00:08+00:00",
       "significance": 6,
-      "score": 69.6,
+      "score": 69.1,
       "verification": "article page",
-      "explanation": "Maximo Robotics deployed a physical AI platform utilizing large tracked robots to automate solar panel installations and alleviate labor shortages."
+      "explanation": "Meta is accelerating its transition to post-quantum cryptography in response to recent AI-assisted cryptanalysis progress that has reduced the security margins of traditional encryption."
     },
     {
       "rank": 9,
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "company": "Google",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "published_utc": "2026-12-21T20:14:47+00:00",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published_utc": "2026-12-22T13:27:18+00:00",
       "significance": 6,
-      "score": 69.5,
+      "score": 68.2,
       "verification": "article page",
-      "explanation": "Google apologized for an editorial lapse after removing a Google Cloud blog post that admitted AI search features reduced click-through traffic to publisher websites."
+      "explanation": "Google acknowledged in a now-deleted blog post that its AI search features are reducing traffic to the websites and publishers it sources information from."
     },
     {
       "rank": 10,
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "company": "Google",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "published_utc": "2026-12-21T18:13:37+00:00",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "company": "Other",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "published_utc": "2026-12-21T12:00:51+00:00",
       "significance": 6,
-      "score": 69.0,
+      "score": 61.9,
       "verification": "article page",
-      "explanation": "Google DeepMind interpretability researcher Neel Nanda resigned due to concerns about the rapid pacing of frontier AI development and joined independent evaluator METR."
+      "explanation": "Exit polls indicate widespread voter opposition to AI data center construction in local communities, impacting over $260 billion in planned projects."
     }
   ]
 }
