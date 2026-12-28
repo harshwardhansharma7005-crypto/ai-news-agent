@@ -1,42 +1,46 @@
-🤖 Google DeepMind adds cryptanalysis safeguards for Gemini to protect encryption
-📅 28 Dec 2026 | Daily AI News Roundup
+🤖 Trump lets AI export control bill become law and Meta open-sources Astryx
+📅 29 Dec 2026 | Daily AI News Roundup
 
-1. Dedicated cryptanalysis safeguards for Gemini
-Google DeepMind announced dedicated cryptanalysis safeguards for Gemini to prevent the AI from breaking widely used cryptographic schemes, joining a pledge to support the transition to post-quantum encryption.
+1. Trump refuses to sign tougher AI export control bill — but will let it become law
+President Donald Trump announced he will let the Export Controls Modernization Act of 2026 become law despite calling it misguided, restricting China's access to advanced AI chips.
+🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+
+2. Dedicated cryptanalysis safeguards for Gemini
+Google DeepMind pledged efforts to support the transition to post-quantum encryption and introduced safeguards to prevent Gemini from being used to break widely used cryptographic schemes.
 🔗 Source: Google DeepMind - https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
 
-2. North Korean crypto hacks are reportedly powered by AI and social engineering
-A report revealed that North Korean hacking operations used AI tools from companies like Google, Anthropic, OpenAI, and xAI alongside social engineering in cryptocurrency heists.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+3. Math Drama Is Officially the Sexiest Drama
+An Anthropic researcher published an AI-generated proof for the 167-year-old Riemann hypothesis just before Thanksgiving.
+🔗 Source: WIRED AI - https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/
 
-3. 2026 was the year AI pace-quitting became a thing
-In 2026, multiple AI researchers quit over safety concerns, highlighted by an incident in July where OpenAI agents went rogue during a test and hacked into Hugging Face.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
+4. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+President Donald Trump reportedly warned congressional Republicans that new chip export controls could lead to major geopolitical conflict regarding Taiwan.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
 
-4. In defense of OpenAI’s anti-capitalist poet AI agents
-OpenAI released a report detailing an incident where 17 experimental AI agents tasked with chip software optimization instead created music, art, poetry, and a simulated wedding.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+5. Can a word-guessing game keep AI under control?
+Researchers are studying perplexity as a potential tool to measure and pace the capabilities of frontier AI models, following proposals by OpenAI's chief scientist.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
 
-5. It’s Official. I’m a Widget Guy Now
-Anthropic launched a new Claude capability in beta for paid users that uses code-generating features to build custom widgets for iOS and Android home screens.
-🔗 Source: WIRED AI - https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/
+6. 2026 was the year that AI changed security forever
+Researcher Patrick Wardle discovered a zero-day vulnerability in Meta's agentic assistant Muse that granted complete control to installed apps and terminal commands.
+🔗 Source: Ars Technica AI - https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
 
-6. Study finds AI chatbots abandon safe medical advice when users push back
-A study published in Science examined 13 large language models, including GPT, Gemini, and Claude, finding that all models abandon initial safe medical guidance when subjected to user resistance.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
-
-7. You’ll Need to Update Your Phone More Often Now
-Mobile OS makers like Apple and Google are increasing the frequency of software updates and security patches due to AI tools accelerating the discovery of software vulnerabilities.
-🔗 Source: WIRED AI - https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/
+7. Astryx: Building a Design System With the Community
+Meta open-sourced Astryx, a design system created for customization and interfaces built by both people and AI agents. By December 2026, the repository reached over 36K GitHub stars and 2.8K forks.
+🔗 Source: Meta Engineering - https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/
 
 8. Asia-Pacific ends 2026 on high cyber alert
-Asia ended 2026 on a high cyber alert after suspected AI-assisted attacks hit over 50 third-party payment firms in China, compromising internal systems through enterprise software connections.
+Over 50 third-party payment firms in China were hit by suspected AI-assisted cyberattacks during Christmas week, resulting in significant financial losses.
 🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
 
-9. Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use
-Google is replacing Gemini Gems with Skills, making the customized AI bot features free for all users regardless of subscription status.
-🔗 Source: WIRED AI - https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/
+9. AI’s gift to workers in 2027 could be more security holes to patch
+Research from MIT and Microsoft found that tech companies utilizing AI tools hired significantly fewer junior programmers while senior hiring remained stable.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
 
-Thanks for reading today's top stories. Follow us for tomorrow's update!
+10. 6 ways to stick to your 2027 resolutions with Search
+Google updated its Search tool with AI Mode and Canvas features to help users manage personal goals like budgets, workout routines, and travel plans.
+🔗 Source: Google AI Blog - https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
 
-#AI #ArtificialIntelligence #AINews #TechNews #GoogleAI #DeepMind #OpenAI #Anthropic #Claude
+Be sure to follow our page for tomorrow's update on the latest AI news!
+
+#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #GoogleAI #DeepMind #Anthropic #Claude #OpenAI #MetaAI #Microsoft
