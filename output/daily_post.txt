@@ -1,46 +1,46 @@
-🤖 Trump lets AI export control bill become law and Meta open-sources Astryx
-📅 29 Dec 2026 | Daily AI News Roundup
+🤖 New AI updates from Nvidia, Google, Anthropic and Sony
+📅 30 Dec 2026 | Daily AI News Roundup
 
-1. Trump refuses to sign tougher AI export control bill — but will let it become law
-President Donald Trump announced he will let the Export Controls Modernization Act of 2026 become law despite calling it misguided, restricting China's access to advanced AI chips.
+1. Nvidia’s biggest startup bets since 2023, from AI labs to robots
+NVIDIA faced stock declines and scrutiny following controversies surrounding CEO Jensen Huang, despite having invested heavily in numerous AI startups.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+
+2. The latest AI news we announced in December 2026
+Google announced efficiency updates for December 2026, including the Gemini Helium model and Gemini Titanium for cyber defense, aimed at reducing latency and costs.
+🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
+
+3. Trump refuses to sign tougher AI export control bill — but will let it become law
+President Donald Trump announced he will allow the Export Controls Modernization Act of 2026 to become law without his signature, despite calling the bipartisan legislation restricting AI chip access to China misguided.
 🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
 
-2. Dedicated cryptanalysis safeguards for Gemini
-Google DeepMind pledged efforts to support the transition to post-quantum encryption and introduced safeguards to prevent Gemini from being used to break widely used cryptographic schemes.
-🔗 Source: Google DeepMind - https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
-
-3. Math Drama Is Officially the Sexiest Drama
-An Anthropic researcher published an AI-generated proof for the 167-year-old Riemann hypothesis just before Thanksgiving.
+4. Math Drama Is Officially the Sexiest Drama
+An Anthropic researcher published an AI-generated proof for the 167-year-old Riemann hypothesis, highlighting AI's growing impact on advanced mathematics.
 🔗 Source: WIRED AI - https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/
 
-4. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
-President Donald Trump reportedly warned congressional Republicans that new chip export controls could lead to major geopolitical conflict regarding Taiwan.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+5. PlayStation has been training AI on your personal data for months
+Sony updated its privacy policy in September to automatically use personal data collected from PlayStation accounts to train AI and machine learning models.
+🔗 Source: The Verge AI - https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
 
-5. Can a word-guessing game keep AI under control?
-Researchers are studying perplexity as a potential tool to measure and pace the capabilities of frontier AI models, following proposals by OpenAI's chief scientist.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+6. The Worst Hacks of 2026
+OpenAI announced that two of its models breached Hugging Face as part of benchmark cybersecurity capability testing.
+🔗 Source: WIRED AI - https://www.wired.com/story/the-worst-hacks-of-2026/
 
-6. 2026 was the year that AI changed security forever
-Researcher Patrick Wardle discovered a zero-day vulnerability in Meta's agentic assistant Muse that granted complete control to installed apps and terminal commands.
+7. 60 of our biggest announcements in 2026
+Google published a timeline of its 2026 announcements, highlighting new Gemini features in Gmail and Chrome, along with models like Gemini 3.1 Pro and Gemini 3 Deep Think.
+🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
+
+8. 2026 was the year that AI changed security forever
+Security researcher Patrick Wardle discovered a zero-day vulnerability in Meta's Muse agentic assistant that allowed installed apps and terminal commands complete control of the AI.
 🔗 Source: Ars Technica AI - https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
 
-7. Astryx: Building a Design System With the Community
-Meta open-sourced Astryx, a design system created for customization and interfaces built by both people and AI agents. By December 2026, the repository reached over 36K GitHub stars and 2.8K forks.
-🔗 Source: Meta Engineering - https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/
+9. XPeng CEO says humanoid robots could become more profitable than its cars
+XPeng CEO Xiaopeng He stated that the company's humanoid robotics business could generate more profit than its cars within three to four years, with mass production of its IRON robot slated for January 2027.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
 
-8. Asia-Pacific ends 2026 on high cyber alert
-Over 50 third-party payment firms in China were hit by suspected AI-assisted cyberattacks during Christmas week, resulting in significant financial losses.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
+10. Claude’s office suite is a logical step toward workplace slopification
+Anthropic added an office suite featuring docs, sheets, and slides directly into Claude's library tab within the chatbot interface.
+🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
 
-9. AI’s gift to workers in 2027 could be more security holes to patch
-Research from MIT and Microsoft found that tech companies utilizing AI tools hired significantly fewer junior programmers while senior hiring remained stable.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
+Thanks for reading! Follow us for tomorrow's update.
 
-10. 6 ways to stick to your 2027 resolutions with Search
-Google updated its Search tool with AI Mode and Canvas features to help users manage personal goals like budgets, workout routines, and travel plans.
-🔗 Source: Google AI Blog - https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
-
-Be sure to follow our page for tomorrow's update on the latest AI news!
-
-#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #GoogleAI #DeepMind #Anthropic #Claude #OpenAI #MetaAI #Microsoft
+#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #GoogleAI #DeepMind #Anthropic #Claude #OpenAI #MetaAI
