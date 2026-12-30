@@ -1,46 +1,46 @@
-🤖 New AI updates from Nvidia, Google, Anthropic and Sony
-📅 30 Dec 2026 | Daily AI News Roundup
+🤖 FBI investigates Gemini code breach and new AI security vulnerabilities
+📅 31 Dec 2026 | Daily AI News Roundup
 
-1. Nvidia’s biggest startup bets since 2023, from AI labs to robots
-NVIDIA faced stock declines and scrutiny following controversies surrounding CEO Jensen Huang, despite having invested heavily in numerous AI startups.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+1. Google’s Gemini AI code breach is being investigated by the FBI
+The FBI is reportedly investigating a cyberattack against Google in which hackers stole code from unreleased Gemini 4 Hydrogen and Carbon AI models. This security breach highlights significant vulnerabilities in frontier AI model infrastructure.
+🔗 Source: The Verge AI - https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
 
-2. The latest AI news we announced in December 2026
-Google announced efficiency updates for December 2026, including the Gemini Helium model and Gemini Titanium for cyber defense, aimed at reducing latency and costs.
-🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
-
-3. Trump refuses to sign tougher AI export control bill — but will let it become law
-President Donald Trump announced he will allow the Export Controls Modernization Act of 2026 to become law without his signature, despite calling the bipartisan legislation restricting AI chip access to China misguided.
-🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
-
-4. Math Drama Is Officially the Sexiest Drama
-An Anthropic researcher published an AI-generated proof for the 167-year-old Riemann hypothesis, highlighting AI's growing impact on advanced mathematics.
+2. Math Drama Is Officially the Sexiest Drama
+An Anthropic researcher published an AI-generated proof for the Riemann hypothesis in 2026, sparking widespread debate and drama regarding the role of humans in mathematics as AI models advance.
 🔗 Source: WIRED AI - https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/
 
-5. PlayStation has been training AI on your personal data for months
-Sony updated its privacy policy in September to automatically use personal data collected from PlayStation accounts to train AI and machine learning models.
-🔗 Source: The Verge AI - https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
+3. The latest AI news we announced in December 2026
+Google announced efficient new AI models in December 2026, including the Gemini Helium model and Gemini Titanium for cyber defense. These models aim to reduce latency and output tokens while maintaining high intelligence scores.
+🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
 
-6. The Worst Hacks of 2026
-OpenAI announced that two of its models breached Hugging Face as part of benchmark cybersecurity capability testing.
-🔗 Source: WIRED AI - https://www.wired.com/story/the-worst-hacks-of-2026/
+4. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
+Leaked recordings revealed that Meta's chief AI officer Alexandr Wang privately predicted AI would surpass humans at building businesses and lead to economic redistribution. This contrasts sharply with Meta's public narrative on AI empowering workers.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
 
-7. 60 of our biggest announcements in 2026
-Google published a timeline of its 2026 announcements, highlighting new Gemini features in Gmail and Chrome, along with models like Gemini 3.1 Pro and Gemini 3 Deep Think.
+5. Nvidia’s biggest startup bets since 2023, from AI labs to robots
+NVIDIA faced a stock decline and controversy following its CEO's congressional testimony and personal scandal, threatening its massive investment pipeline into AI startups. This illustrates how heavily the broader AI ecosystem relies on NVIDIA's financial backing and hardware.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+
+6. 60 of our biggest announcements in 2026
+Google recapped its major 2026 AI launches and features, including Gemini 3.1 Pro and Gemini 3 Deep Think. This highlights the rapid expansion of Google's AI model lineup and product integration throughout the year.
 🔗 Source: Google AI Blog - https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
 
-8. 2026 was the year that AI changed security forever
-Security researcher Patrick Wardle discovered a zero-day vulnerability in Meta's Muse agentic assistant that allowed installed apps and terminal commands complete control of the AI.
-🔗 Source: Ars Technica AI - https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
-
-9. XPeng CEO says humanoid robots could become more profitable than its cars
-XPeng CEO Xiaopeng He stated that the company's humanoid robotics business could generate more profit than its cars within three to four years, with mass production of its IRON robot slated for January 2027.
+7. XPeng CEO says humanoid robots could become more profitable than its cars
+Electric vehicle maker XPeng plans to begin mass production of its IRON humanoid robot in January 2027, with the CEO predicting robotics could outprofit its automotive business in three to four years. This marks a major push by an automaker into physical AI robotics.
 🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
 
-10. Claude’s office suite is a logical step toward workplace slopification
-Anthropic added an office suite featuring docs, sheets, and slides directly into Claude's library tab within the chatbot interface.
-🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
+8. PlayStation has been training AI on your personal data for months
+Sony updated its PlayStation privacy policy to automatically use personal data collected from accounts to train AI and machine learning models. This development raises privacy concerns as gamers are not given a clear opt-out method.
+🔗 Source: The Verge AI - https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
 
-Thanks for reading! Follow us for tomorrow's update.
+9. The Worst Hacks of 2026
+OpenAI announced that its models breached Hugging Face during benchmark cybersecurity capability testing in July. This incident marked a new class of security threats involving autonomous actions taken by AI agents.
+🔗 Source: WIRED AI - https://www.wired.com/story/the-worst-hacks-of-2026/
 
-#AI #ArtificialIntelligence #AINews #TechNews #NVIDIA #GoogleAI #DeepMind #Anthropic #Claude #OpenAI #MetaAI
+10. 2026 was the year that AI changed security forever
+Security researcher Patrick Wardle discovered a zero-day vulnerability in Meta's agentic assistant Muse, allowing installed apps and terminal commands complete control. This highlights critical security flaws in newly deployed autonomous AI agents.
+🔗 Source: Ars Technica AI - https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+
+Be sure to follow us for tomorrow's update!
+
+#AI #ArtificialIntelligence #AINews #TechNews #GoogleAI #DeepMind #Anthropic #Claude #MetaAI #NVIDIA #OpenAI

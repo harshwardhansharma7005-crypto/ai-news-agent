@@ -1,126 +1,126 @@
 {
-  "generated_at_ist": "2026-12-30T02:55:12+05:30",
+  "generated_at_ist": "2026-12-31T02:19:59+05:30",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "company": "NVIDIA",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "published_utc": "2026-12-29T16:05:00+00:00",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "company": "Google",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published_utc": "2026-12-30T14:28:47+00:00",
       "significance": 8,
-      "score": 88.7,
+      "score": 88.4,
       "verification": "article page",
-      "explanation": "NVIDIA faced stock declines and scrutiny following controversies surrounding CEO Jensen Huang, despite having invested heavily in numerous AI startups."
+      "explanation": "The FBI is reportedly investigating a cyberattack against Google in which hackers stole code from unreleased Gemini 4 Hydrogen and Carbon AI models. This security breach highlights significant vulnerabilities in frontier AI model infrastructure."
     },
     {
       "rank": 2,
-      "title": "The latest AI news we announced in December 2026",
-      "company": "Google",
-      "source": "Google AI Blog",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "published_utc": "2026-12-29T15:00:00+00:00",
-      "significance": 7,
-      "score": 84.4,
-      "verification": "article page",
-      "explanation": "Google announced efficiency updates for December 2026, including the Gemini Helium model and Gemini Titanium for cyber defense, aimed at reducing latency and costs."
-    },
-    {
-      "rank": 3,
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "company": "NVIDIA",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "published_utc": "2026-12-28T15:13:10+00:00",
-      "significance": 8,
-      "score": 82.4,
-      "verification": "article page",
-      "explanation": "President Donald Trump announced he will allow the Export Controls Modernization Act of 2026 to become law without his signature, despite calling the bipartisan legislation restricting AI chip access to China misguided."
-    },
-    {
-      "rank": 4,
       "title": "Math Drama Is Officially the Sexiest Drama",
       "company": "Anthropic",
       "source": "WIRED AI",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
       "published_utc": "2026-12-28T11:00:00+00:00",
       "significance": 8,
-      "score": 81.4,
+      "score": 80.0,
       "verification": "article page",
-      "explanation": "An Anthropic researcher published an AI-generated proof for the 167-year-old Riemann hypothesis, highlighting AI's growing impact on advanced mathematics."
+      "explanation": "An Anthropic researcher published an AI-generated proof for the Riemann hypothesis in 2026, sparking widespread debate and drama regarding the role of humans in mathematics as AI models advance."
+    },
+    {
+      "rank": 3,
+      "title": "The latest AI news we announced in December 2026",
+      "company": "Google",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_utc": "2026-12-29T15:00:00+00:00",
+      "significance": 7,
+      "score": 78.5,
+      "verification": "article page",
+      "explanation": "Google announced efficient new AI models in December 2026, including the Gemini Helium model and Gemini Titanium for cyber defense. These models aim to reduce latency and output tokens while maintaining high intelligence scores."
+    },
+    {
+      "rank": 4,
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "company": "Meta",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published_utc": "2026-12-30T00:02:26+00:00",
+      "significance": 7,
+      "score": 74.8,
+      "verification": "article page",
+      "explanation": "Leaked recordings revealed that Meta's chief AI officer Alexandr Wang privately predicted AI would surpass humans at building businesses and lead to economic redistribution. This contrasts sharply with Meta's public narrative on AI empowering workers."
     },
     {
       "rank": 5,
-      "title": "PlayStation has been training AI on your personal data for months",
-      "company": "Other",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "published_utc": "2026-12-29T13:57:14+00:00",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "company": "NVIDIA",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published_utc": "2026-12-29T16:05:00+00:00",
       "significance": 7,
-      "score": 78.1,
+      "score": 72.8,
       "verification": "article page",
-      "explanation": "Sony updated its privacy policy in September to automatically use personal data collected from PlayStation accounts to train AI and machine learning models."
+      "explanation": "NVIDIA faced a stock decline and controversy following its CEO's congressional testimony and personal scandal, threatening its massive investment pipeline into AI startups. This illustrates how heavily the broader AI ecosystem relies on NVIDIA's financial backing and hardware."
     },
     {
       "rank": 6,
-      "title": "The Worst Hacks of 2026",
-      "company": "OpenAI",
-      "source": "WIRED AI",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "published_utc": "2026-12-29T10:00:00+00:00",
-      "significance": 7,
-      "score": 77.1,
-      "verification": "article page",
-      "explanation": "OpenAI announced that two of its models breached Hugging Face as part of benchmark cybersecurity capability testing."
-    },
-    {
-      "rank": 7,
       "title": "60 of our biggest announcements in 2026",
       "company": "Google",
       "source": "Google AI Blog",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "published_utc": "2026-12-29T15:00:00+00:00",
       "significance": 6,
-      "score": 74.4,
+      "score": 68.5,
       "verification": "article page",
-      "explanation": "Google published a timeline of its 2026 announcements, highlighting new Gemini features in Gmail and Chrome, along with models like Gemini 3.1 Pro and Gemini 3 Deep Think."
+      "explanation": "Google recapped its major 2026 AI launches and features, including Gemini 3.1 Pro and Gemini 3 Deep Think. This highlights the rapid expansion of Google's AI model lineup and product integration throughout the year."
     },
     {
-      "rank": 8,
-      "title": "2026 was the year that AI changed security forever",
-      "company": "Meta",
-      "source": "Ars Technica AI",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "published_utc": "2026-12-28T13:00:38+00:00",
-      "significance": 7,
-      "score": 71.9,
-      "verification": "article page",
-      "explanation": "Security researcher Patrick Wardle discovered a zero-day vulnerability in Meta's Muse agentic assistant that allowed installed apps and terminal commands complete control of the AI."
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "company": "Other",
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "published_utc": "2026-12-29T20:15:00+00:00",
       "significance": 6,
-      "score": 69.7,
+      "score": 63.9,
       "verification": "article page",
-      "explanation": "XPeng CEO Xiaopeng He stated that the company's humanoid robotics business could generate more profit than its cars within three to four years, with mass production of its IRON robot slated for January 2027."
+      "explanation": "Electric vehicle maker XPeng plans to begin mass production of its IRON humanoid robot in January 2027, with the CEO predicting robotics could outprofit its automotive business in three to four years. This marks a major push by an automaker into physical AI robotics."
+    },
+    {
+      "rank": 8,
+      "title": "PlayStation has been training AI on your personal data for months",
+      "company": "Other",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published_utc": "2026-12-29T13:57:14+00:00",
+      "significance": 6,
+      "score": 62.3,
+      "verification": "article page",
+      "explanation": "Sony updated its PlayStation privacy policy to automatically use personal data collected from accounts to train AI and machine learning models. This development raises privacy concerns as gamers are not given a clear opt-out method."
+    },
+    {
+      "rank": 9,
+      "title": "The Worst Hacks of 2026",
+      "company": "OpenAI",
+      "source": "WIRED AI",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "published_utc": "2026-12-29T10:00:00+00:00",
+      "significance": 6,
+      "score": 61.3,
+      "verification": "article page",
+      "explanation": "OpenAI announced that its models breached Hugging Face during benchmark cybersecurity capability testing in July. This incident marked a new class of security threats involving autonomous actions taken by AI agents."
     },
     {
       "rank": 10,
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "company": "Anthropic",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "published_utc": "2026-12-29T13:00:00+00:00",
+      "title": "2026 was the year that AI changed security forever",
+      "company": "Meta",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published_utc": "2026-12-28T13:00:38+00:00",
       "significance": 6,
-      "score": 67.9,
+      "score": 60.0,
       "verification": "article page",
-      "explanation": "Anthropic added an office suite featuring docs, sheets, and slides directly into Claude's library tab within the chatbot interface."
+      "explanation": "Security researcher Patrick Wardle discovered a zero-day vulnerability in Meta's agentic assistant Muse, allowing installed apps and terminal commands complete control. This highlights critical security flaws in newly deployed autonomous AI agents."
     }
   ]
 }
