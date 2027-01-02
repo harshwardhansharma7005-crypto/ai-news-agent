@@ -1,69 +1,33 @@
 {
-  "generated_at_ist": "2027-01-02T02:54:41+05:30",
+  "generated_at_ist": "2027-01-03T01:03:49+05:30",
   "story_count": 7,
   "stories": [
     {
       "rank": 1,
-      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-      "company": "Other",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "published_utc": "2027-01-01T21:08:31+00:00",
-      "significance": 7,
-      "score": 79.9,
-      "verification": "article page",
-      "explanation": "Standalone AI voice recorder maker Plaud suffered a data breach in which a hacker accessed private recordings, transcriptions, and AI summaries."
-    },
-    {
-      "rank": 2,
       "title": "AI is coming up with math that even experts find strange",
       "company": "OpenAI",
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "published_utc": "2026-12-31T19:27:58+00:00",
-      "significance": 7,
-      "score": 73.5,
+      "significance": 8,
+      "score": 80.0,
       "verification": "article page",
-      "explanation": "OpenAI deployed AI agents that used a new 'tensor geometry' method to produce mathematical proofs tackling major challenges, though researchers debate the origins and novelty of the approach."
+      "explanation": "OpenAI deployed AI agents that reportedly cracked complex math problems, including the Riemann hypothesis, using a new method called tensor geometry."
+    },
+    {
+      "rank": 2,
+      "title": "A bad week for Anthropic and privacy",
+      "company": "Anthropic",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "published_utc": "2027-01-02T18:12:30+00:00",
+      "significance": 7,
+      "score": 79.7,
+      "verification": "article page",
+      "explanation": "Anthropic faced criticism after admitting it included undisclosed device fingerprinting code in the Claude Desktop app and unintentionally shared user chat and location data with a third-party vendor."
     },
     {
       "rank": 3,
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "company": "Google",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "published_utc": "2026-12-30T14:28:47+00:00",
-      "significance": 7,
-      "score": 70.0,
-      "verification": "article page",
-      "explanation": "The FBI is investigating a cyberattack against Google in which hackers stole code from two recently released Gemini AI models, Gemini 4 Hydrogen and Carbon."
-    },
-    {
-      "rank": 4,
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "company": "Meta",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "published_utc": "2026-12-30T00:02:26+00:00",
-      "significance": 7,
-      "score": 70.0,
-      "verification": "article page",
-      "explanation": "Leaked remarks from Meta chief AI officer Alexandr Wang reveal private predictions that AI will surpass humans in business and potentially hollow out the economy, contradicting public messaging."
-    },
-    {
-      "rank": 5,
-      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "company": "Anthropic",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "published_utc": "2027-01-01T16:56:47+00:00",
-      "significance": 6,
-      "score": 68.9,
-      "verification": "article page",
-      "explanation": "Anthropic admitted that its Claude app unintentionally sent chat titles and location data to third-party fraud prevention firm Sift for over two years."
-    },
-    {
-      "rank": 6,
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "company": "Hugging Face",
       "source": "Hugging Face Blog",
@@ -72,19 +36,55 @@
       "significance": 6,
       "score": 66.0,
       "verification": "article page",
-      "explanation": "Hugging Face released Agentic Resource Discovery 1.0 alongside Banyan, a discovery service providing AI agents a standard protocol to search and fetch live data from over 125,000 public variables."
+      "explanation": "Hugging Face released Agentic Resource Discovery 1.0 and Banyan, a discovery service using the Open Knowledge Format to connect AI agents to over 125,000 public data variables."
     },
     {
-      "rank": 7,
+      "rank": 4,
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "company": "Other",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published_utc": "2027-01-01T21:08:31+00:00",
+      "significance": 6,
+      "score": 64.4,
+      "verification": "article page",
+      "explanation": "AI voice recorder brand Plaud announced a data breach where a hacker may have accessed private user recordings, transcriptions, and AI summaries."
+    },
+    {
+      "rank": 5,
       "title": "2026’s biggest power play",
       "company": "Meta",
       "source": "The Verge AI",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "published_utc": "2026-12-31T12:00:00+00:00",
       "significance": 6,
-      "score": 61.6,
+      "score": 60.0,
       "verification": "article page",
-      "explanation": "Meta's new AI data center in Louisiana is projected to consume massive amounts of electricity, leading utility Entergy to plan three new gas plants."
+      "explanation": "Meta's new AI data center in rural Louisiana was slated to consume massive amounts of electricity, prompting local utility Entergy to plan three new gas plants."
+    },
+    {
+      "rank": 6,
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "company": "OpenAI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published_utc": "2026-12-31T18:30:00+00:00",
+      "significance": 5,
+      "score": 50.0,
+      "verification": "article page",
+      "explanation": "Multiple AI startups and projects, including Character.ai and Mem, have shut down or filed for bankruptcy amid scaling and funding challenges."
+    },
+    {
+      "rank": 7,
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "company": "Microsoft",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+      "published_utc": "2027-01-02T18:53:25+00:00",
+      "significance": 4,
+      "score": 49.8,
+      "verification": "article page",
+      "explanation": "Xbox CEO Asha Sharma predicted in a social media post that video games will help advance artificial superintelligence in 2027."
     }
   ]
 }

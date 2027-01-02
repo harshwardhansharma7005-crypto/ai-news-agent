@@ -1,34 +1,34 @@
-🤖 AI Security Breaches and New Tech Developments Shape Today's Top Stories
-📅 02 Jan 2027 | Daily AI News Roundup
+🤖 AI cracks complex math problems and new data breaches spark privacy concerns
+📅 03 Jan 2027 | Daily AI News Roundup
 
-1. Plaud says a hacker may have accessed your private recordings and conversations
-Standalone AI voice recorder maker Plaud suffered a data breach in which a hacker accessed private recordings, transcriptions, and AI summaries.
-🔗 Source: The Verge AI - https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
-
-2. AI is coming up with math that even experts find strange
-OpenAI deployed AI agents that used a new 'tensor geometry' method to produce mathematical proofs tackling major challenges, though researchers debate the origins and novelty of the approach.
+1. AI is coming up with math that even experts find strange
+OpenAI deployed AI agents that reportedly cracked complex math problems, including the Riemann hypothesis, using a new method called tensor geometry.
 🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
 
-3. Google’s Gemini AI code breach is being investigated by the FBI
-The FBI is investigating a cyberattack against Google in which hackers stole code from two recently released Gemini AI models, Gemini 4 Hydrogen and Carbon.
-🔗 Source: The Verge AI - https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+2. A bad week for Anthropic and privacy
+Anthropic faced criticism after admitting it included undisclosed device fingerprinting code in the Claude Desktop app and unintentionally shared user chat and location data with a third-party vendor.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/
 
-4. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
-Leaked remarks from Meta chief AI officer Alexandr Wang reveal private predictions that AI will surpass humans in business and potentially hollow out the economy, contradicting public messaging.
-🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
-
-5. Anthropic says it ‘unintentionally’ sent chat and location data to a third party
-Anthropic admitted that its Claude app unintentionally sent chat titles and location data to third-party fraud prevention firm Sift for over two years.
-🔗 Source: The Verge AI - https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
-
-6. Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data
-Hugging Face released Agentic Resource Discovery 1.0 alongside Banyan, a discovery service providing AI agents a standard protocol to search and fetch live data from over 125,000 public variables.
+3. Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data
+Hugging Face released Agentic Resource Discovery 1.0 and Banyan, a discovery service using the Open Knowledge Format to connect AI agents to over 125,000 public data variables.
 🔗 Source: Hugging Face Blog - https://huggingface.co/blog/agentic-resource-discovery
 
-7. 2026’s biggest power play
-Meta's new AI data center in Louisiana is projected to consume massive amounts of electricity, leading utility Entergy to plan three new gas plants.
+4. Plaud says a hacker may have accessed your private recordings and conversations
+AI voice recorder brand Plaud announced a data breach where a hacker may have accessed private user recordings, transcriptions, and AI summaries.
+🔗 Source: The Verge AI - https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+
+5. 2026’s biggest power play
+Meta's new AI data center in rural Louisiana was slated to consume massive amounts of electricity, prompting local utility Entergy to plan three new gas plants.
 🔗 Source: The Verge AI - https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
 
-Drop a comment with your thoughts and make sure to follow us for tomorrow's AI update!
+6. The AI graveyard: a running list of projects and startups that didn’t make it
+Multiple AI startups and projects, including Character.ai and Mem, have shut down or filed for bankruptcy amid scaling and funding challenges.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
 
-#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #GoogleAI #DeepMind #MetaAI #Anthropic #Claude #HuggingFace
+7. Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’
+Xbox CEO Asha Sharma predicted in a social media post that video games will help advance artificial superintelligence in 2027.
+🔗 Source: TechCrunch AI - https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/
+
+Follow our page for tomorrow's update on the latest AI news.
+
+#AI #ArtificialIntelligence #AINews #TechNews #OpenAI #Anthropic #Claude #HuggingFace #MetaAI #Microsoft
